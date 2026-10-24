@@ -62,7 +62,8 @@ export const modifierNames = {
     illuminate: [
         "ALL",
         "MINDLESS MASSES",
-        "APPROPRIATORS"
+        "APPROPRIATORS",
+        "VOTE SNATCHERS"
     ]
 };
 
@@ -79,7 +80,9 @@ const patchPeriods = [
     { id: 9, name: "Into the Unjust 4.1", start: "10/23/2025", end: "12/30/2025" },
     { id: 10, name: "Machinery Of Oppression", start: "02/10/2026", end: "03/16/2026" },
     { id: 11, name: "Entrenched Division", start: "03/17/2026", end: "04/27/2026" },
-    { id: 12, name: "Exo Experts", start: "04/27/2026", end: "Present" },
+    { id: 12, name: "Exo Experts", start: "04/27/2026", end: "08/12/2026" },
+    { id: 13, name: "Devoid of Liberty", start: "08/12/2026", end: "09/20/2026" },
+    { id: 14, name: "Ironclad Democracy", start: "09/21/2026", end: "Present" },
 ];
 
 const difficultiesNames = [
@@ -152,11 +155,19 @@ const missionNames = [
         "RESTART PUMPS",
         "NEUTRALIZE GROUND-TO-ORBIT DEFENSES",
         "HALT CYBORG PRODUCTION",
+        "COMMANDO: AQUIRE EVIDENCE",
+        "COMMANDO: EXTRACT INTEL",
+        "COMMANDO: SECURE BLACK BOX",
+        "CONFISCATE ASSETS",
         "DESTROY EXOSPIRE",
         "SABOTAGE ORGO-PLASMA SYNTHESIS",
         "ANNEX UNTAPPED MINERAL SITES",
         "SEIZE INDUSTRIAL COMPLEX",
-        "RAPID AQUISITION"
+        "RAPID AQUISITION",
+        "DESTROY GAZER SPIRE",
+        "DEMOCRATIZE THE VOID",
+        "EXTRACT ANOMALOUS MATERIAL",
+        "INFILTRATE ILLUMINATE LAIR",
     ],
     [
         "ERADICATE TERMINID SWARM",
@@ -167,7 +178,9 @@ const missionNames = [
         "DEFEND EVACUATION SITE",
         "RETRIEVE ESSENTIAL PERSONNEL",
         "BLITZ: SECURE RESEARCH SITE",
-        "REPEL INVASION FLEET"
+        "BLITZ: DESTROY BIO-PROCESSORS",
+        "REPEL INVASION FLEET",
+        "BLITZ: DESTROY WARP GATEWAY"
     ],
 ];
 
@@ -261,6 +274,11 @@ const strategemsDict = {
     sup_bullet_storm: createItem("Bullet Storm", "MGX-42 Bullet Storm", "Support"),
     exo_lumberer: createItem("Lumberer Exosuit", "EXO-51 Lumberer Exosuit", "Support"),
     exo_breakthrough: createItem("Breakthrough Exosuit", "EXO-55 Breakthrough Exosuit", "Support"),
+    sup_melta: createItem("Meltagun", "40-K Meltagun", "Support"),
+    frv_supply: createItem("Supply FRV", "M-103 Supply FRV", "Support"),
+    eagle_gas: createItem("Eagle Gas Strike", "Eagle Gas Strike", "Eagle/Orbital"),
+    maelstrom: createItem("Maelstrom", "TD-110 Maelstrom", "Support"),    
+
 };
 
 const weaponsDict = {
@@ -314,6 +332,11 @@ const weaponsDict = {
     stoker: createItem("Stoker", "SMG/FLAM-34 Stoker", "Primary", 'webp'),
     sweeper: createItem("Sweeper", "SG-97 Sweeper", "Primary", 'webp'),
     gallant: createItem("Gallant", "SMG-203 Gallant", "Primary", 'webp'),
+    hot_shot: createItem("Hot Shot", "40-K Hot-Shot", "Primary", 'webp'),
+    hyena: createItem("Hyena", "R-4 Hyena", "Primary", 'webp'),
+    arbitrator: createItem("Arbitrator", "AR-11 Arbitrator", "Primary", 'webp'),
+    evictor: createItem("Evictor", "GL-15 Evictor", "Primary", 'webp'),
+    sai: createItem("Sai", "LAS-12 Sai", "Primary", 'webp'),
 
     peacemaker: createItem("Peacemaker", "P-2 Peacemaker", "Secondary", 'webp'),
     redeemer: createItem("Redeemer", "P-19 Redeemer", "Secondary", 'webp'),
@@ -338,6 +361,9 @@ const weaponsDict = {
     entrenchment_tool: createItem("Entrenchment Tool", "CQC-73 Entrenchment Tool", "Secondary", 'webp'),
     veto: createItem("Veto", "P-69 Veto", "Secondary", 'webp'),
     missile_pistol: createItem("Missile Pistol", "P-33 Missile Pistol", "Secondary", 'webp'),
+    bolt_pistol: createItem("Bolt Pistol", "40-K Bolt_Pistol", "Secondary", 'webp'),
+
+    breacher: createItem("Breacher", "P-34 Breacher", "Secondary", 'webp'),
 
     grenade_frag: createItem("Frag", "G-6 Frag", "Throwable", 'webp'),
     grenade_he: createItem("High Explosive", "G-12 High Explosive", "Throwable", 'webp'),
@@ -359,6 +385,10 @@ const weaponsDict = {
     grenade_smokescreen: createItem("Smokescreen", "G-89 Smokescreen", "Throwable", 'webp'),
     grenade_shield: createItem("Shield", "G/SH-39 Shield", "Throwable", 'webp'),
     giga_grenade: createItem("Giga Grenade", "G-48 Giga Grenade", "Throwable", 'webp'),
+    melta_mine: createItem("Melta Mine", "G/40-K Melta Mine", "Throwable", 'webp'),
+
+    grenade_immolation: createItem("Immolation", "G-8 Immolation", "Throwable", 'webp'),
+    grenade_at_seeker: createItem("AT Seeker", "G-60 Anti-Tank Seeker", "Throwable", 'webp'),
 };
 
 const armorsDict = {
@@ -390,6 +420,8 @@ const armorsDict = {
     'CONCUSSIVE PADDING, HAZMAT': createItem('Concussive Padding, Hazmat', "", "", 'svg'),
     'CONCUSSIVE PADDING, REINFORCED': createItem('Concussive Padding, Reinforced', "", "", 'svg'),
     'OXYGENATOR': createItem('Oxygenator', "", "", 'svg'),
+    'TRUE GRIT': createItem('True Grit', "", "", 'webp'),
+    'BLUNT-FORCE MITIGATION': createItem('Blunt-Force Mitigation', "", "", 'svg'),
 };
 
 const itemsDict = { ...strategemsDict, ...weaponsDict, ...armorsDict };
