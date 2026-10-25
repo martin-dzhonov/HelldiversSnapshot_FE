@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Layout from "./Layout";
 import GalleryPage from "./pages/GalleryPage";
+import PatchesPage from "./pages/PatchesPage";
 import StrategemsPage from "./pages/StrategemsPage";
 import StrategemDetailsPage from "./pages/StrategemDetailsPage";
 import AboutPage from "./pages/AboutPage";
@@ -62,6 +63,14 @@ function App() {
                     element={
                         <Layout>
                             <GalleryPage />
+                        </Layout>
+                    }
+                ></Route>
+                <Route
+                    path="patches"
+                    element={
+                        <Layout>
+                            <PatchesPage />
                         </Layout>
                     }
                 ></Route>

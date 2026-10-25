@@ -12,7 +12,8 @@ import {
     Title,
     Tooltip,
 } from "chart.js";
-import { isDev, itemsDict, itemsChartConfig as config } from "../../constants";
+import { isDev, itemsChartConfig as config } from "../../constants";
+import { itemsDict } from "../../constants_equipment";
 import { getItemColor } from "../../utils/utils";
 import { formatValue, getValueColor, getValueRaw } from "../../utils/chartUtils";
 import useMobile from "../../hooks/useMobile";
@@ -38,7 +39,7 @@ const ImageChart = ({ barData, filters, options, legendItems, limit = 10, showFu
         if (!barData) return null;
 
         //return Object.fromEntries(Object.entries(barData).slice(0, 5));
-        
+
         if (limit && !showFull) {
             return Object.fromEntries(Object.entries(barData).slice(0, limit));
         }

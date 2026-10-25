@@ -1,6 +1,9 @@
 import ItemRank from "./ItemRank";
 import { getItemColor } from "../utils/utils";
-import { itemsDict, patchPeriods } from "../constants";
+import { patchPeriods } from "../constants";
+import {
+    itemsDict
+} from '../constants_equipment';
 
 function ItemRankings({ strategemValues, id, filters, updateFilter }) {
     const data = strategemValues.values[patchPeriods.length - 1 - filters.patch.id];;

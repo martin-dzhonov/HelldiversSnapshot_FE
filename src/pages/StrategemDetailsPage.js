@@ -7,9 +7,11 @@ import BarChart from "../components/charts/BarChart";
 import Loader from "../components/Loader";
 import {
     patchPeriods,
-    strategemsDict,
     factions,
 } from "../constants";
+import {
+    strategemsDict
+} from '../constants_equipment';
 import {
     getCompanionChartData,
     getItemMiscCharts,

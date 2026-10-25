@@ -1,7 +1,7 @@
 import "../styles/App.css";
 import "../styles/GamesPage.css";
 
-import { strategemsDict, weaponsDict } from "../constants";
+import { strategemsDict, weaponsDict } from "../constants_equipment";
 import { useState, useEffect } from "react";
 import { useMobile } from '../hooks/useMobile';
 import { apiBaseUrl } from '../constants';

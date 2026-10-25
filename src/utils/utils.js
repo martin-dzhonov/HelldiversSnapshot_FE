@@ -1,11 +1,8 @@
 import {
     itemCategoryColors,
     itemCategories,
-    strategemsDict,
-    weaponsDict,
     weaponCategoryColors,
     weaponCategories,
-    itemsDict,
     patchPeriods,
     difficultiesNamesShort,
     missionTypes,
@@ -13,6 +10,11 @@ import {
     factionColors,
     distChartColors
 } from "../constants";
+import {
+    strategemsDict,
+    weaponsDict,
+    itemsDict
+} from '../constants_equipment';
 import * as chartsSettings from "../settings/chartSettings";
 
 
@@ -157,9 +159,9 @@ function getTrendCharts(data, filters, id, isMobile = false) {
     if (!strategemData) return { faction: null, patch: null };
 
     const ranks = strategemData.ranks;
-    
+
     const factionsDataset = factions.map((faction) => {
-        if(!data[faction]) return -1;
+        if (!data[faction]) return -1;
         if (data[faction].total.loadouts < 5) return -1;
         return getDatasetValue(data[faction], filters, ranks, id);
     }
@@ -183,7 +185,7 @@ function getTrendCharts(data, filters, id, isMobile = false) {
     let startIndex = patchesValues.length - filters.patch.id - 1;
     let endIndex = startIndex + sectionSize;
 
-    if(patchesValues.length - startIndex < 2){
+    if (patchesValues.length - startIndex < 2) {
         startIndex += -1;
     }
 

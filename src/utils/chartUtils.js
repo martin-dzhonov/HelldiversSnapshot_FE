@@ -1,4 +1,4 @@
-import { itemsDict } from "../constants";
+import { itemsDict } from "../constants_equipment";
 
 const formatValue = (name, value) => {
     if (!Number.isFinite(value)) return value;

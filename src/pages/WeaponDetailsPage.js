@@ -9,8 +9,10 @@ import Loader from "../components/Loader";
 import {
     patchPeriods,
     factions,
-    weaponsDict,
 } from "../constants";
+import {
+    weaponsDict
+} from '../constants_equipment';
 import {
     getCompanionChartData,
     getItemMiscCharts,

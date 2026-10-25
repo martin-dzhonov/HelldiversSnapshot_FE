@@ -1,10 +1,12 @@
 import '../styles/GalleryPage.css';
 import {
     itemCategories,
-    strategemsDict,
     weaponCategories,
-    weaponsDict
 } from '../constants';
+import {
+    strategemsDict,
+    weaponsDict
+} from '../constants_equipment';
 import { useNavigate } from 'react-router-dom';
 import { getItemId } from '../utils/utils';
 import { useState } from 'react';
