@@ -1,0 +1,917 @@
+{
+    "sentry_autocannon": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Health",
+                    [
+                        200,
+                        400
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        180,
+                        150
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Lifetime",
+                    [
+                        180,
+                        150
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        300,
+                        450
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        300,
+                        450
+                    ]
+                ]
+            ]
+        },
+        "1.000.402": {
+            "buff": [
+                "Sentries now have a higher destruction value so most explosions do not instantly destroy them regardless of the damage amount."
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "durability",
+                    [
+                        0,
+                        80
+                    ]
+                ]
+            ]
+        }
+    },
+    "sentry_arc": {
+        "1.001.104": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        150,
+                        120
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Lifetime",
+                    [
+                        180,
+                        150
+                    ]
+                ]
+            ],
+            "na": [
+                [
+                    "Charge Cooldown",
+                    [
+                        3,
+                        1
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Now has a moderate stun effect that builds up per hit on its targets.",
+                [
+                    "Stagger Force",
+                    [
+                        20,
+                        35
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                "Increased health by 33%."
+            ]
+        }
+    },
+    "sentry_flame": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "particle damage",
+                    [
+                        3,
+                        8
+                    ]
+                ]
+            ]
+        },
+        "1.006.300": {
+            "buff": [
+                "Can now damage targets within 3 meters of the sentry.",
+                [
+                    "Health",
+                    [
+                        200,
+                        400
+                    ]
+                ]
+            ]
+        },
+        "1.006.202": {
+            "buff": [
+                "Increased damage by 50%",
+                "Increased how fast it panics enemies",
+                [
+                    "Range",
+                    [
+                        20,
+                        34
+                    ]
+                ]
+            ]
+        },
+        "1.006.100": {
+            "buff": [
+                "Fire now causes slowing and confusion effects"
+            ]
+        },
+        "1.003.200": {
+            "buff": [
+                [
+                    "Fire damage resistance",
+                    [
+                        0,
+                        95
+                    ]
+                ],
+                [
+                    "Cooldown",
+                    [
+                        150,
+                        100
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                "Burning and fire Damage now scales with enemy size",
+                [
+                    "Burn damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ],
+            "nerf": [
+                "Incendiary Ammunition now less effective at igniting enemies",
+                "Robotic enemies are harder to set on fire than organic ones.",
+                [
+                    "Particle Damage",
+                    [
+                        4,
+                        2
+                    ]
+                ],
+                [
+                    "status strength",
+                    [
+                        10,
+                        2
+                    ]
+                ]
+            ]
+        }
+    },
+    "sentry_gatling": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Health",
+                    [
+                        200,
+                        400
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        180,
+                        150
+                    ]
+                ],
+                [
+                    "Max ammo",
+                    [
+                        400,
+                        500
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Lifetime",
+                    [
+                        180,
+                        150
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Stagger force",
+                    [
+                        15,
+                        20
+                    ]
+                ]
+            ]
+        },
+        "1.000.402": {
+            "buff": [
+                "Sentries now have a higher destruction value so most explosions do not instantly destroy them regardless of the damage amount."
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        80,
+                        90
+                    ]
+                ],
+                [
+                    "Damage against Durable parts",
+                    [
+                        7.5,
+                        25
+                    ]
+                ],
+                [
+                    "durability*",
+                    [
+                        0,
+                        80
+                    ]
+                ]
+            ]
+        }
+    },
+    "sentry_gas": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Health",
+                    [
+                        200,
+                        400
+                    ]
+                ]
+            ]
+        },
+        "1.006.202": {
+            "buff": [
+                "Gas now slows enemies by 25%"
+            ]
+        }
+    },
+    "sentry_laser": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Health",
+                    [
+                        200,
+                        400
+                    ]
+                ]
+            ]
+        },
+        "1.006.202": {
+            "buff": [
+                [
+                    "heat capacity",
+                    [
+                        200,
+                        250
+                    ]
+                ]
+            ]
+        }
+    },
+    "sentry_mortar": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Health",
+                    [
+                        200,
+                        400
+                    ]
+                ]
+            ]
+        },
+        "1.000.402": {
+            "buff": [
+                "Sentries now have a higher destruction value so most explosions do not instantly destroy them regardless of the damage amount."
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "durability",
+                    [
+                        0,
+                        80
+                    ]
+                ]
+            ]
+        }
+    },
+    "sentry_ems": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Health",
+                    [
+                        200,
+                        400
+                    ]
+                ]
+            ]
+        },
+        "1.004.000": {
+            "buff": [
+                [
+                    "Stagger force",
+                    [
+                        10,
+                        50
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "push force",
+                    [
+                        40,
+                        0
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        180,
+                        150
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Lifetime",
+                    [
+                        180,
+                        150
+                    ]
+                ]
+            ]
+        },
+        "1.000.402": {
+            "buff": [
+                "Sentries now have a higher destruction value so most explosions do not instantly destroy them regardless of the damage amount."
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "durability",
+                    [
+                        0,
+                        80
+                    ]
+                ]
+            ]
+        }
+    },
+    "sentry_mg": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Health",
+                    [
+                        200,
+                        400
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        120,
+                        90
+                    ]
+                ],
+                [
+                    "Max ammo",
+                    [
+                        125,
+                        175
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Lifetime",
+                    [
+                        180,
+                        150
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Stagger force",
+                    [
+                        15,
+                        20
+                    ]
+                ]
+            ]
+        },
+        "1.000.402": {
+            "buff": [
+                "Sentries now have a higher destruction value so most explosions do not instantly destroy them regardless of the damage amount."
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "durability",
+                    [
+                        0,
+                        80
+                    ]
+                ],
+                [
+                    "projectile damage",
+                    [
+                        80,
+                        90
+                    ]
+                ],
+                [
+                    "Damage against Durable parts",
+                    [
+                        7.5,
+                        25
+                    ]
+                ],
+                [
+                    "cooldown",
+                    [
+                        180,
+                        120
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                "Increased health to match other Sentries."
+            ]
+        }
+    },
+    "sentry_rocket": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Health",
+                    [
+                        200,
+                        400
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        180,
+                        150
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Lifetime",
+                    [
+                        180,
+                        150
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        300,
+                        525
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        300,
+                        525
+                    ]
+                ]
+            ]
+        },
+        "1.000.402": {
+            "buff": [
+                "Sentries now have a higher destruction value so most explosions do not instantly destroy them regardless of the damage amount."
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                "Decreased spread.",
+                "Now prioritizes larger targets.",
+                [
+                    "Projectile Stagger Force",
+                    [
+                        20,
+                        35
+                    ]
+                ],
+                [
+                    "Explosion radius",
+                    [
+                        1,
+                        4
+                    ]
+                ],
+                [
+                    "projectile damage",
+                    [
+                        200,
+                        300
+                    ]
+                ],
+                [
+                    "durability",
+                    [
+                        0,
+                        80
+                    ]
+                ],
+                [
+                    "Range",
+                    [
+                        75,
+                        100
+                    ]
+                ]
+            ],
+            "na": [
+                [
+                    "Rockets per salvo",
+                    [
+                        2,
+                        1
+                    ]
+                ]
+            ]
+        }
+    },
+    "grenade_encampment": {
+        "1.006.300": {
+            "buff": [
+                "Ballistic cover armor increased from Medium to Heavy"
+            ]
+        },
+        "1.006.100": {
+            "nerf": [
+                [
+                    "Explosion Armor Penetration",
+                    [
+                        "Heavy",
+                        "Medium"
+                    ]
+                ]
+            ]
+        },
+        "1.006.001": {
+            "buff": [
+                [
+                    "Explosion Armor Penetration",
+                    [
+                        "Medium",
+                        "Heavy"
+                    ]
+                ]
+            ]
+        }
+    },
+    "encampment_hmg": {
+        "1.001.100": {
+            "buff": [
+                "Can now damage heavier enemies like Chargers, Bile Titans, Impalers, Hulks.",
+                [
+                    "Stagger force",
+                    [
+                        20,
+                        25
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                "Increased rotation speed by 100%."
+            ]
+        }
+    },
+    "shield_relay": {
+        "1.001.201": {
+            "buff": [
+                [
+                    "lifetime",
+                    [
+                        30,
+                        40
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                "Removed charge delay between damage taken.",
+                [
+                    "charge rate",
+                    [
+                        300,
+                        400
+                    ]
+                ],
+                [
+                    "Radius",
+                    [
+                        8,
+                        15
+                    ]
+                ]
+            ],
+            "nerf": [
+                "Once the shield is down, it will no longer regenerate."
+            ]
+        }
+    },
+    "mines_at": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Demo Force",
+                    [
+                        30,
+                        40
+                    ]
+                ]
+            ]
+        },
+        "1.002.101": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        180,
+                        120
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                "The mines are now only triggered by heavier enemies like Chargers, Bile Titans, Impalers, Hulks",
+                [
+                    "Damage",
+                    [
+                        800,
+                        2000
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Explosion Inner Radius",
+                    [
+                        5,
+                        3
+                    ]
+                ],
+                [
+                    "Explosion Outer Radius",
+                    [
+                        10,
+                        7
+                    ]
+                ],
+                [
+                    "Demo Force",
+                    [
+                        40,
+                        30
+                    ]
+                ],
+                [
+                    "Stagger Force",
+                    [
+                        50,
+                        30
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Demo Force",
+                    [
+                        30,
+                        40
+                    ]
+                ],
+                [
+                    "Explosion Inner Radius",
+                    [
+                        1.2,
+                        5
+                    ]
+                ],
+                [
+                    "Explosion Outer Radius",
+                    [
+                        6,
+                        10
+                    ]
+                ],
+                [
+                    "Stagger Force",
+                    [
+                        30,
+                        50
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Explosion damage",
+                    [
+                        1000,
+                        800
+                    ]
+                ]
+            ]
+        }
+    },
+    "mines_infantry": {
+        "1.002.101": {
+            "buff": [
+                "The deployment spread of mines has been increased by 20% to minimize the risk of chain explosions",
+                [
+                    "Damage",
+                    [
+                        350,
+                        700
+                    ]
+                ],
+                [
+                    "Cooldown",
+                    [
+                        180,
+                        120
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "explosion damage",
+                    [
+                        250,
+                        350
+                    ]
+                ]
+            ]
+        }
+    },
+    "mines_incendiary": {
+        "1.003.000": {
+            "buff": [
+                "Burning and fire Damage now scales with enemy size",
+                [
+                    "Burn damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ],
+            "nerf": [
+                "Incendiary Ammunition now less effective at igniting enemies",
+                "Robotic enemies are harder to set on fire than organic ones."
+            ]
+        },
+        "1.002.101": {
+            "buff": [
+                "The deployment spread of mines has been increased by 20% to minimize the risk of chain explosions",
+                [
+                    "Damage",
+                    [
+                        210,
+                        300
+                    ]
+                ],
+                [
+                    "Cooldown",
+                    [
+                        180,
+                        120
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "explosion damage",
+                    [
+                        150,
+                        210
+                    ]
+                ],
+                [
+                    "Stagger Force",
+                    [
+                        20,
+                        30
+                    ]
+                ],
+                [
+                    "Push Force",
+                    [
+                        10,
+                        30
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                "Fire damage per tick increased by 50%"
+            ]
+        }
+    }
+}

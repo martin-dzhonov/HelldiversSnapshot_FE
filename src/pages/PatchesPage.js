@@ -1,91 +1,191 @@
-import '../styles/GalleryPage.css';
-import {
-    itemCategories,
-    weaponCategories,
-} from '../constants';
-import {
-    strategemsDict,
-    weaponsDict
-} from '../constants_equipment';
-import { useNavigate } from 'react-router-dom';
-import { getItemId } from '../utils/utils';
+import '../styles/PatchesPage.css';
 import { useState } from 'react';
+import { strategemsDict, weaponsDict } from '../constants_equipment';
+import { patch_history } from '../patch_history_2';
 
-function ItemGroup({ title, items, itemClassName, imgWrapperClass, onClick }) {
-    return (
-        <div className="groups-title-wrapper">
-            <div className="groups-title-text-wrapper">{title}</div>
-            <div className={itemClassName.includes("armor") ? "weapons-group-container" : "group-container"}>
-                {items.map((item) => (
-                    <div key={item.name} className={itemClassName} onClick={() => onClick(item)}>
-                        <div className={imgWrapperClass}>
-                            <img src={item.image} alt="" loading="lazy" />
-                        </div>
-                        <div className="armory-item-name">{item.name}</div>
-                    </div>
+const equipmentDict = {
+    ...strategemsDict,
+    ...weaponsDict,
+};
+
+const isStrategem = (itemId) =>
+    Object.hasOwn(strategemsDict, itemId);
+
+const isWeapon = (itemId) =>
+    Object.hasOwn(weaponsDict, itemId);
+
+function PatchChangeCard({ itemId, changes }) {
+    const item = equipmentDict[itemId];
+
+    const formatChange = (change) => {
+        // Format: ["Magazine Capacity", [16, 13]]
+        if (Array.isArray(change)) {
+            const [title, values] = change;
+
+            if (Array.isArray(values)) {
+                return `${title}: ${values.join(' > ')}`;
+            }
+
+            // Format: ["Stagger", "Increased"]
+            return `${title}: ${values}`;
+        }
+
+        // Format: "Increased stagger"
+        return change;
+    };
+
+    const renderChangeList = (entries, type) => {
+        if (!entries || entries.length === 0) {
+            return null;
+        }
+
+        return (
+            <ul className={`patch-change-list patch-change-${type}`}>
+                {entries.map((change, index) => (
+                    <li key={`${type}-${index}`}>
+                        {formatChange(change)}
+                    </li>
                 ))}
-            </div>
-        </div>
-    );
-}
+            </ul>
+        );
+    };
 
-function GalleryPage() {
-    const navigate = useNavigate();
-    const [type, setType] = useState(0);
-    const strategemCategories = itemCategories.slice(1);
-    const galleryCategories = ["STRATEGEM", "WEAPONS"]
+    const buffs = changes.buff || [];
+    const nerfs = changes.nerf || [];
+    const other = changes['n/a'] || [];
+
+    const hasBuffs = buffs.length > 0;
+    const hasNerfsOrOther =
+        nerfs.length > 0 || other.length > 0;
+
+    // Don't render an empty changes container.
+    const hasChanges = hasBuffs || hasNerfsOrOther;
 
     return (
-        <div className="content-wrapper">
-            <div className="type-buttons-wrapper text-medium">
-                {galleryCategories.map((label, index) => (
+        <div className="patch-change-card">
+            {/* Equipment image and name */}
+            <div className="patch-item-info">
+                <div
+                    className={`patch-item-image ${isWeapon(itemId)
+                        ? 'patch-item-image-weapon'
+                        : ''
+                        }`}
+                >
+                    {item?.image && (
+                        <img
+                            src={item.image}
+                            alt={item.nameFull || item.name || itemId}
+                            loading="lazy"
+                        />
+                    )}
+                </div>
+
+                <div className="patch-item-name">
+                    {item?.name || itemId}
+                </div>
+            </div>
+
+            {/* Only render columns that contain changes */}
+            {hasChanges && (
+                <div className="patch-item-changes">
                     <div
-                        key={label}
-                        className={`${type === index ? 'snapshot-type-button-active' : 'snapshot-type-button'} text-medium`}
-                        onClick={() => setType(index)}>
-                        {label}
+                        className={`patch-change-columns ${hasBuffs && hasNerfsOrOther
+                            ? 'patch-change-columns-both'
+                            : 'patch-change-columns-single'
+                            }`}
+                    >
+                        {/* Left column: buffs */}
+                        {hasBuffs && (
+                            <div className="patch-change-column">
+                                {renderChangeList(buffs, 'buff')}
+                            </div>
+                        )}
+
+                        {/* Right column: nerfs and other */}
+                        {hasNerfsOrOther && (
+                            <div className="patch-change-column">
+                                {renderChangeList(nerfs, 'nerf')}
+                                {renderChangeList(other, 'other')}
+                            </div>
+                        )}
                     </div>
-                ))}
-            </div>
-
-            {type === 0 && (
-                <div className="groups-wrapper">
-                    {strategemCategories.map((category) => {
-                        const filtered = Object.values(strategemsDict).filter((item) => item.category === category);
-                        return (
-                            <ItemGroup
-                                key={category}
-                                title={category}
-                                items={filtered}
-                                itemClassName="armory-item-wrapper"
-                                imgWrapperClass="item-img-wrapper"
-                                onClick={(item) => navigate(`/strategem/${getItemId(item.name)}`)}
-                            />
-                        );
-                    })}
                 </div>
             )}
-
-            {type === 1 && (
-                <div className="groups-wrapper">
-                    {weaponCategories.map((category) => {
-                        const filtered = Object.values(weaponsDict).filter((item) => item.category === category);
-                        return (
-                            <ItemGroup
-                                key={category}
-                                title={category}
-                                items={filtered}
-                                itemClassName={`armory-weapons-wrapper armory-weapons-wrapper-${category}`}
-                                imgWrapperClass="armory-weapons-img-wrapper"
-                                onClick={(item) => navigate(`/weapons/${getItemId(item.name)}`)}
-                            />
-                        );
-                    })}
-                </div>
-            )}
-
         </div>
     );
 }
 
-export default GalleryPage;
+function PatchesPage() {
+    const patchVersions = Object.keys(patch_history).reverse();
+
+    const [selectedPatch, setSelectedPatch] = useState(
+        patchVersions[0] || ''
+    );
+
+    const patchChanges = patch_history[selectedPatch] || {};
+    const entries = Object.entries(patchChanges);
+
+    const strategemChanges = entries.filter(([itemId]) =>
+        isStrategem(itemId)
+    );
+
+    const weaponChanges = entries.filter(([itemId]) =>
+        isWeapon(itemId)
+    );
+
+    const otherChanges = entries.filter(
+        ([itemId]) =>
+            !isStrategem(itemId) && !isWeapon(itemId)
+    );
+
+    // Don't render category sections with no cards.
+    const renderGrid = (items) => {
+        if (items.length === 0) {
+            return null;
+        }
+
+        return (
+            <section className="patch-section">
+                <div className="patch-changes-grid">
+                    {items.map(([itemId, changes]) => (
+                        <PatchChangeCard
+                            key={itemId}
+                            itemId={itemId}
+                            changes={changes}
+                        />
+                    ))}
+                </div>
+            </section>
+        );
+    };
+
+    return (
+        <div className="content-wrapper patch-history-page">
+            {/* Patch version selector */}
+            <div className="patch-version-list">
+                {patchVersions.map((version) => (
+                    <button
+                        key={version}
+                        type="button"
+                        className={`patch-version-button ${selectedPatch === version
+                            ? 'patch-version-button-active'
+                            : ''
+                            }`}
+                        onClick={() => setSelectedPatch(version)}
+                    >
+                        {version}
+                    </button>
+                ))}
+            </div>
+
+            {/* Equipment cards without category headings or empty sections */}
+            <div className="patch-changes-list">
+                {renderGrid(strategemChanges)}
+                {renderGrid(weaponChanges)}
+                {renderGrid(otherChanges)}
+            </div>
+        </div>
+    );
+}
+
+export default PatchesPage;

@@ -21,7 +21,7 @@ const getValueColor = (value) => {
 };
 
 const getValueRaw = (item, valuesRaw, key) => {
-    const { name, category } = item;
+    const { name } = item;
 
     if (name === 'Name') {
         return itemsDict[key].name;

@@ -1,0 +1,676 @@
+{
+    "grenade_inc": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Start Amount",
+                    [
+                        3,
+                        4
+                    ]
+                ],
+                [
+                    "Resupply Count",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        5
+                    ]
+                ]
+            ]
+        },
+        "1.003.200": {
+            "buff": [
+                [
+                    "Fire Duration",
+                    [
+                        16,
+                        20
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                "Burning Damage now scales with enemy size",
+                [
+                    "Burn Damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ]
+        },
+        "1.002.001": {
+            "buff": [
+                "Increased the fire duration"
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Explosion Damage",
+                    [
+                        150,
+                        300
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                "Fire Damage per tick increased by 50%"
+            ]
+        }
+    },
+    "urchin": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Start Amount",
+                    [
+                        3,
+                        4
+                    ]
+                ],
+                [
+                    "Resupply Count",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        5
+                    ]
+                ]
+            ]
+        },
+        "1.004.000": {
+            "buff": [
+                [
+                    "Stagger Force",
+                    [
+                        0,
+                        50
+                    ]
+                ],
+                [
+                    "Stagger Impulse",
+                    [
+                        15,
+                        0
+                    ]
+                ]
+            ]
+        },
+        "1.003.200": {
+            "buff": [
+                "Now staggers and affects Large sized enemies"
+            ]
+        }
+    },
+    "grenade_he": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Start Amount",
+                    [
+                        3,
+                        4
+                    ]
+                ],
+                [
+                    "Resupply Count",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        5
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        400,
+                        800
+                    ]
+                ]
+            ]
+        }
+    },
+    "grenade_termite": {
+        "1.003.000": {
+            "buff": [
+                [
+                    "Burn Damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Time until it ignites the thermite shortened.",
+                "Time until it explodes slightly reduced.",
+                [
+                    "Explosion Damage",
+                    [
+                        100,
+                        2000
+                    ]
+                ],
+                [
+                    "Explosion Inner Radius",
+                    [
+                        1,
+                        1.5
+                    ]
+                ],
+                [
+                    "Explosion Outer Radius",
+                    [
+                        2,
+                        2.5
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        3
+                    ]
+                ]
+            ]
+        }
+    },
+    "grenade_inc_impact": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Start Amount",
+                    [
+                        3,
+                        4
+                    ]
+                ],
+                [
+                    "Resupply Count",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        5
+                    ]
+                ]
+            ]
+        },
+        "1.003.200": {
+            "buff": [
+                [
+                    "Fire Duration",
+                    [
+                        8,
+                        15
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                "Burning Damage now scales with enemy size",
+                [
+                    "Burn Damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ]
+        }
+    },
+    "grenade_impact": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Start Amount",
+                    [
+                        3,
+                        4
+                    ]
+                ],
+                [
+                    "Resupply Count",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        5
+                    ]
+                ]
+            ]
+        }
+    },
+    "grenade_stun": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Start Amount",
+                    [
+                        3,
+                        4
+                    ]
+                ],
+                [
+                    "Resupply Count",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        5
+                    ]
+                ]
+            ]
+        },
+        "1.004.000": {
+            "buff": [
+                [
+                    "Stagger Force",
+                    [
+                        0,
+                        50
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "nerf": [
+                "Bile Titans can no longer be stunned."
+            ]
+        }
+    },
+    "grenade_smoke": {
+        "1.004.100": {
+            "buff": [
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        5
+                    ]
+                ]
+            ]
+        }
+    },
+    "grenade_arc": {
+        "1.006.001": {
+            "buff": [
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        5
+                    ]
+                ],
+                [
+                    "Start Amount",
+                    [
+                        3,
+                        4
+                    ]
+                ]
+            ]
+        }
+    },
+    "grenade_gas": {
+        "1.006.202": {
+            "buff": [
+                "Gas now slows enemies by 25%"
+            ]
+        },
+        "1.002.001": {
+            "buff": [
+                [
+                    "Demo Force",
+                    [
+                        10,
+                        30
+                    ]
+                ]
+            ]
+        }
+    },
+    "giga_grenade": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Resupply Count",
+                    [
+                        1,
+                        2
+                    ]
+                ]
+            ]
+        }
+    },
+    "grenade_drone": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Start Amount",
+                    [
+                        3,
+                        4
+                    ]
+                ],
+                [
+                    "Resupply Count",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        5
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        400,
+                        500
+                    ]
+                ]
+            ]
+        }
+    },
+    "grenade_frag": {
+        "1.004.100": {
+            "buff": [
+                [
+                    "Max Amount",
+                    [
+                        5,
+                        6
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "Buff": [
+                [
+                    "Shrapnel Count",
+                    [
+                        30,
+                        35
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        250,
+                        500
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Shrapnel Damage increased by roughly 50%.",
+                [
+                    "Projectile standard Damage",
+                    [
+                        80,
+                        110
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        8,
+                        35
+                    ]
+                ],
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        5
+                    ]
+                ],
+                [
+                    "Resupply Count",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Explosion Inner Radius",
+                    [
+                        2,
+                        4
+                    ]
+                ],
+                [
+                    "Explosion Outer Radius",
+                    [
+                        8,
+                        10
+                    ]
+                ]
+            ]
+        }
+    },
+    "pineapple": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Start Amount",
+                    [
+                        3,
+                        4
+                    ]
+                ],
+                [
+                    "Resupply Count",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        5
+                    ]
+                ]
+            ]
+        },
+        "1.006.001": {
+            "buff": [
+                [
+                    "Max Amount",
+                    [
+                        3,
+                        4
+                    ]
+                ],
+                [
+                    "Start Amount",
+                    [
+                        2,
+                        3
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Shrapnel count",
+                    [
+                        7,
+                        18
+                    ]
+                ],
+                [
+                    "Shrapnel Explosion Inner Radius",
+                    [
+                        1,
+                        2.5
+                    ]
+                ],
+                [
+                    "Shrapnel Explosion Damage",
+                    [
+                        70,
+                        100
+                    ]
+                ],
+                [
+                    "Demo Force",
+                    [
+                        20,
+                        30
+                    ]
+                ]
+            ]
+        }
+    },
+    "throwing_knife": {
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        250,
+                        300
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        100,
+                        150
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Max Amount",
+                    [
+                        8,
+                        20
+                    ]
+                ]
+            ]
+        }
+    },
+    "dynamite": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Max Amount",
+                    [
+                        3,
+                        4
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Armor Penetration",
+                    [
+                        "Medium",
+                        "Heavy"
+                    ]
+                ],
+                [
+                    "Damage",
+                    [
+                        700,
+                        1000
+                    ]
+                ],
+                [
+                    "Demo Force",
+                    [
+                        30,
+                        40
+                    ]
+                ],
+                [
+                    "Stagger",
+                    [
+                        30,
+                        40
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Max Amount",
+                    [
+                        4,
+                        3
+                    ]
+                ]
+            ]
+        }
+    }
+}

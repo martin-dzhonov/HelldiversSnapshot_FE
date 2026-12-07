@@ -1,0 +1,1060 @@
+{
+    "eagle_110mm": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Explosion Damage",
+                    [
+                        200,
+                        300
+                    ]
+                ],
+                [
+                    "Explosion Durable Damage",
+                    [
+                        200,
+                        300
+                    ]
+                ],
+                [
+                    "Explosion Armor Penetration",
+                    [
+                        "Medium",
+                        "Heavy"
+                    ]
+                ],
+                "Rockets are fired in a closer pattern to each other"
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Uses",
+                    [
+                        2,
+                        3
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        250,
+                        600
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        250,
+                        600
+                    ]
+                ],
+                [
+                    "Projectile Armor Penetration",
+                    [
+                        "Anti-Tank II",
+                        "Anti-Tank III"
+                    ]
+                ],
+                [
+                    "Projectile Stagger Force",
+                    [
+                        20,
+                        35
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                "Improved targeting.",
+                [
+                    "Projectile Armor Penetration",
+                    [
+                        "Anti-Tank I",
+                        "Anti-Tank II"
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Projectile Damage",
+                    [
+                        600,
+                        250
+                    ]
+                ],
+                [
+                    "Explosion Armor Penetration",
+                    [
+                        "Anti-Tank I",
+                        "Medium"
+                    ]
+                ]
+            ]
+        }
+    },
+    "eagle_500kg": {
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        1400,
+                        2000
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        1400,
+                        2000
+                    ]
+                ],
+                [
+                    "Explosion damage",
+                    [
+                        1200,
+                        1500
+                    ]
+                ],
+                [
+                    "Explosion Inner Radius",
+                    [
+                        6.7,
+                        10
+                    ]
+                ],
+                [
+                    "Explosion Outer Radius",
+                    [
+                        20,
+                        25
+                    ]
+                ]
+            ]
+        }
+    },
+    "eagle_airstrike": {
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        500,
+                        1500
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        500,
+                        1500
+                    ]
+                ]
+            ]
+        }
+    },
+    "eagle_cluster": {
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        500,
+                        1500
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        500,
+                        1500
+                    ]
+                ]
+            ]
+        }
+    },
+    "eagle_gas": {
+        "1.007.200": {
+            "nerf": [
+                [
+                    "Demo Force",
+                    [
+                        50,
+                        40
+                    ]
+                ]
+            ]
+        }
+    },
+    "eagle_napalm": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Explosion Inner Radius",
+                    [
+                        1.6,
+                        2
+                    ]
+                ],
+                [
+                    "Explosion Outer Radius",
+                    [
+                        8,
+                        10
+                    ]
+                ],
+                "Larger spread pattern"
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Burn damage",
+                    [
+                        50,
+                        100
+                    ]
+                ],
+                [
+                    "Heavy Burn Durable Damage",
+                    [
+                        80,
+                        200
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Heavy Burn Damage",
+                    [
+                        400,
+                        200
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        500,
+                        1500
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        500,
+                        1500
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                "Fire damage per tick increased by 50%"
+            ]
+        }
+    },
+    "eagle_smoke": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Radius",
+                    [
+                        8,
+                        12
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        500,
+                        1500
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        500,
+                        1500
+                    ]
+                ]
+            ]
+        }
+    },
+    "eagle_strafe": {
+        "1.001.104": {
+            "buff": [
+                [
+                    "Explosion Inner Radius",
+                    [
+                        1.5,
+                        2.5
+                    ]
+                ],
+                [
+                    "Explosion Outer Radius",
+                    [
+                        4.5,
+                        5
+                    ]
+                ],
+                [
+                    "Explosion damage",
+                    [
+                        250,
+                        350
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        300,
+                        350
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        100,
+                        200
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                "Increased armor penetration, can now damage heavily armored enemies",
+                [
+                    "uses",
+                    [
+                        3,
+                        4
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Projectile Durable Damage",
+                    [
+                        150,
+                        100
+                    ]
+                ]
+            ]
+        }
+    },
+    "barrage_120": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        2500,
+                        3500
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        2500,
+                        3500
+                    ]
+                ],
+                [
+                    "Explosion Damage",
+                    [
+                        750,
+                        1200
+                    ]
+                ],
+                [
+                    "Explosion Durable Damage",
+                    [
+                        750,
+                        1200
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        300,
+                        2500
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        300,
+                        2500
+                    ]
+                ]
+            ]
+        },
+        "1.001.002": {
+            "buff": [
+                "Reduced time between salvoes.",
+                [
+                    "cooldown",
+                    [
+                        240,
+                        180
+                    ]
+                ]
+            ]
+        },
+        "1.000.100": {
+            "buff": [
+                "Increased duration of the bombardment.",
+                "Decreased spread."
+            ]
+        }
+    },
+    "barrage_380": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        3500,
+                        4000
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        3500,
+                        4000
+                    ]
+                ],
+                [
+                    "Explosion Damage",
+                    [
+                        1000,
+                        1500
+                    ]
+                ],
+                [
+                    "Explosion Durable Damage",
+                    [
+                        1000,
+                        1500
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        450,
+                        3500
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        450,
+                        3500
+                    ]
+                ],
+                [
+                    "Projectile Stagger Force",
+                    [
+                        20,
+                        50
+                    ]
+                ]
+            ]
+        },
+        "1.000.100": {
+            "buff": [
+                "Increased duration of the bombardment.",
+                "Decreased spread."
+            ]
+        }
+    },
+    "orbital_airburst": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "cooldown",
+                    [
+                        100,
+                        90
+                    ]
+                ],
+                [
+                    "Cone Angle",
+                    [
+                        35,
+                        27
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Salvoes",
+                    [
+                        3,
+                        4
+                    ]
+                ],
+                [
+                    "Pause between salvoes",
+                    [
+                        3,
+                        4
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "cooldown",
+                    [
+                        120,
+                        100
+                    ]
+                ]
+            ]
+        }
+    },
+    "orbital_ems": {
+        "1.003.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        250,
+                        300
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        250,
+                        300
+                    ]
+                ],
+                [
+                    "Demo Force",
+                    [
+                        30,
+                        50
+                    ]
+                ],
+                [
+                    "Stagger Force",
+                    [
+                        15,
+                        60
+                    ]
+                ],
+                [
+                    "Push Force",
+                    [
+                        10,
+                        15
+                    ]
+                ],
+                [
+                    "Projectile Armor Penetration",
+                    [
+                        "Medium",
+                        "Anti-Tank III"
+                    ]
+                ]
+            ]
+        }
+    },
+    "orbital_gas": {
+        "1.006.202": {
+            "buff": [
+                "Gas now slows enemies by 25%"
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Gas now causes blindness and confuses enemies and Helldivers"
+            ],
+            "nerf": [
+                [
+                    "Gas DPS",
+                    [
+                        50,
+                        25
+                    ]
+                ]
+            ]
+        }
+    },
+    "barrage_gatling": {
+        "1.001.104": {
+            "buff": [
+                [
+                    "Explosion damage",
+                    [
+                        250,
+                        350
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        300,
+                        350
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        100,
+                        200
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                "Increased fire rate by 25%.",
+                "Increased armor penetration, can now damage heavily armored enemies.",
+                [
+                    "rounds per salvo",
+                    [
+                        30,
+                        60
+                    ]
+                ],
+                [
+                    "cooldown",
+                    [
+                        80,
+                        70
+                    ]
+                ],
+                [
+                    "Bullet Stagger Force",
+                    [
+                        30,
+                        35
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Bullet Durable damage",
+                    [
+                        150,
+                        100
+                    ]
+                ],
+                [
+                    "Explosion Stagger Force",
+                    [
+                        40,
+                        35
+                    ]
+                ],
+                [
+                    "Explosion Push Force",
+                    [
+                        10,
+                        5
+                    ]
+                ]
+            ]
+        }
+    },
+    "orbital_laser": {
+        "1.003.000": {
+            "buff": [
+                [
+                    "Burn damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        300,
+                        600
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        150,
+                        600
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                "Fire damage per tick increased by 50%"
+            ]
+        }
+    },
+    "barrage_napalm": {
+        "1.003.000": {
+            "buff": [
+                [
+                    "Burn damage",
+                    [
+                        50,
+                        100
+                    ]
+                ],
+                [
+                    "Heavy Burn Armor Penetration",
+                    [
+                        "Light",
+                        "Heavy"
+                    ]
+                ],
+                [
+                    "Heavy Burn Durable Damage",
+                    [
+                        80,
+                        200
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Heavy Burn Damage",
+                    [
+                        400,
+                        200
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        250,
+                        500
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        250,
+                        500
+                    ]
+                ]
+            ]
+        }
+    },
+    "orbital_precision": {
+        "1.007.100": {
+            "buff": [
+                [
+                    "cooldown",
+                    [
+                        90,
+                        80
+                    ]
+                ]
+            ]
+        },
+        "1.006.300": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        3500,
+                        4000
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        3500,
+                        4000
+                    ]
+                ],
+                [
+                    "Explosion Damage",
+                    [
+                        1000,
+                        1500
+                    ]
+                ],
+                [
+                    "Explosion Durable Damage",
+                    [
+                        1000,
+                        1500
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        450,
+                        3500
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        450,
+                        3500
+                    ]
+                ],
+                [
+                    "Projectile Stagger Force",
+                    [
+                        20,
+                        50
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "cooldown",
+                    [
+                        100,
+                        90
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Call In Time",
+                    [
+                        4,
+                        2
+                    ]
+                ]
+            ]
+        }
+    },
+    "orbital_railcannon": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        7500,
+                        10000
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        7500,
+                        10000
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        210,
+                        180
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        2000,
+                        7500
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        2000,
+                        7500
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Explosion damage",
+                    [
+                        500,
+                        0
+                    ]
+                ]
+            ]
+        }
+    },
+    "orbital_smoke": {
+        "1.006.001": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        100,
+                        75
+                    ]
+                ]
+            ]
+        },
+        "1.003.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        0,
+                        300
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        0,
+                        300
+                    ]
+                ],
+                [
+                    "Demo Force",
+                    [
+                        0,
+                        50
+                    ]
+                ],
+                [
+                    "Stagger Force",
+                    [
+                        0,
+                        60
+                    ]
+                ],
+                [
+                    "Push Force",
+                    [
+                        0,
+                        15
+                    ]
+                ]
+            ]
+        }
+    },
+    "barrage_walking": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        3500,
+                        4000
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        3500,
+                        4000
+                    ]
+                ],
+                [
+                    "Explosion Damage",
+                    [
+                        1000,
+                        1500
+                    ]
+                ],
+                [
+                    "Explosion Durable Damage",
+                    [
+                        1000,
+                        1500
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        450,
+                        3500
+                    ]
+                ],
+                [
+                    "Projectile Durable Damage",
+                    [
+                        450,
+                        3500
+                    ]
+                ],
+                [
+                    "Projectile Stagger Force",
+                    [
+                        20,
+                        50
+                    ]
+                ]
+            ]
+        },
+        "1.001.002": {
+            "buff": [
+                [
+                    "number of salvoes",
+                    [
+                        3,
+                        5
+                    ]
+                ]
+            ],
+            "na": [
+                "Decreased movement speed by 40%."
+            ]
+        }
+    }
+}

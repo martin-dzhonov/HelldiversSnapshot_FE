@@ -1,0 +1,245 @@
+.patch-history-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+/* Patch version selector */
+.patch-version-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.patch-version-button {
+    padding: 10px 16px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.patch-version-button:hover {
+    background: #ffffff12;
+    border-color: #aaa;
+}
+
+.patch-version-button-active {
+    background: #d6b85a;
+    border-color: #d6b85a;
+    color: #171717;
+}
+
+/* Equipment sections */
+.patch-changes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+.patch-section {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+/* Responsive grid for equipment cards */
+.patch-changes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,
+            minmax(min(100%, 380px), 1fr));
+    gap: 16px;
+    align-items: stretch;
+    min-width: 0;
+}
+
+/* Individual equipment card */
+.patch-change-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    gap: 12px;
+    padding: 16px;
+    border: 1px solid white;
+    border-radius: 6px;
+    background: #ffffff08;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    height: 100%;
+    align-content: start;
+}
+
+/* Top row: icon and name */
+.patch-item-info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+    text-align: left;
+}
+
+/* Equipment image */
+.patch-item-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 80px;
+    width: 80px;
+    height: 60px;
+}
+
+.patch-item-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* Larger weapon icons */
+.patch-item-image-weapon {
+    flex-basis: 100px;
+    width: 100px;
+    height: 70px;
+}
+
+.patch-item-image-weapon img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/* Equipment name */
+.patch-item-name {
+    font-family: 'CustomFont';
+    color: white;
+    font-weight: 600;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Changes container */
+.patch-item-changes {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Change columns */
+.patch-change-columns {
+    display: grid;
+    min-width: 0;
+    gap: 16px;
+}
+
+/* Show two columns when both contain changes */
+.patch-change-columns-both {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Show one full-width column when only one side has changes */
+.patch-change-columns-single {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.patch-change-column {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Change lists */
+.patch-change-list {
+    margin: 0;
+    padding-left: 20px;
+    min-width: 0;
+}
+
+.patch-change-column .patch-change-list {
+    padding-left: 18px;
+}
+
+.patch-change-column .patch-change-list+.patch-change-list {
+    margin-top: 8px;
+}
+
+.patch-change-list li {
+    padding: 2px 0;
+    line-height: 1.5;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+/* Buff, nerf, and other colors */
+.patch-change-buff {
+    color: #75d49a;
+}
+
+.patch-change-nerf {
+    color: #f08080;
+}
+
+.patch-change-other {
+    color: #d6b85a;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .patch-changes-list {
+        gap: 20px;
+    }
+
+    .patch-changes-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .patch-change-card {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .patch-item-info {
+        gap: 10px;
+    }
+
+    .patch-item-image {
+        flex-basis: 64px;
+        width: 64px;
+        height: 50px;
+    }
+
+    /* Larger weapon icons on mobile */
+    .patch-item-image-weapon {
+        flex-basis: 76px;
+        width: 76px;
+        height: 56px;
+    }
+
+    .patch-item-name {
+        font-size: 0.85rem;
+    }
+
+    .patch-item-changes {
+        font-size: 0.9rem;
+    }
+
+    .patch-change-columns {
+        gap: 10px;
+    }
+
+    .patch-change-column .patch-change-list {
+        padding-left: 16px;
+    }
+
+    .patch-version-button {
+        padding: 8px 10px;
+        font-size: 0.9rem;
+    }
+}

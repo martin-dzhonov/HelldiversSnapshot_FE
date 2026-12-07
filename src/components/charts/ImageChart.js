@@ -61,15 +61,14 @@ const ImageChart = ({ barData, filters, options, legendItems, limit = 10, showFu
                 },
             ],
         };
-    }, [data]);
+    }, [data, options]);
 
     const chartHeight = useMemo(() => {
         if (!data) return 0;
         return Object.keys(data).length * options.sectionSize;
-    }, [data]);
+    }, [data, options]);
 
     useMemo(() => {
-        if (!itemsDict) return;
         const images = {};
         let loadedCount = 0;
         Object.keys(itemsDict).forEach((key) => {
@@ -84,7 +83,7 @@ const ImageChart = ({ barData, filters, options, legendItems, limit = 10, showFu
                 }
             };
         });
-    }, [itemsDict]);
+    }, []);
 
     const getChartYOffset = () => {
         const offsets = config.chartYOffset[filters.page];

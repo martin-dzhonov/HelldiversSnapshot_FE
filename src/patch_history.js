@@ -1,4 +1,4 @@
-const patch_classified = {
+const patch_history = {
     "1.000.100": {
         breaker: {
             buff: [],
@@ -29,7 +29,7 @@ const patch_classified = {
             ],
             "n/a": []
         },
-        flamethrower: {
+        sup_flamethrower: {
             buff: [
                 "Increased damage per second by 50 %"
             ],
@@ -89,7 +89,7 @@ const patch_classified = {
         },
         sup_amr: {
             buff: [
-                "Damage increased by 30%"
+                "+30%"
             ],
             nerf: [],
             "n/a": []
@@ -181,7 +181,7 @@ const patch_classified = {
             ],
             "n/a": []
         },
-        adjudicator: {
+        adjucator: {
             buff: [
                 "Reduced recoil",
                 "Increased maximum mags from 6 to 8",
@@ -302,7 +302,7 @@ const patch_classified = {
             nerf: [],
             "n/a": []
         },
-        dagger: {
+        laser_pistol: {
             buff: [
                 "Increased damage from 150 to 200"
             ],
@@ -491,7 +491,7 @@ const patch_classified = {
             nerf: [],
             "n/a": []
         },
-        patriot: {
+        exo_patriot: {
             buff: [
                 "Increased projectile damage from 80 to 90",
                 "Increased projectile damage against durable* body parts from 7.5% to 25%"
@@ -527,7 +527,7 @@ const patch_classified = {
             nerf: [],
             "n/a": []
         },
-        adjudicator: {
+        adjucator: {
             buff: [
                 "Increased magazine capacity from 25 to 30",
                 "Increased projectile damage against durable* body parts from 10% to 20%"
@@ -640,4 +640,8 @@ const patch_classified = {
             "n/a": []
         }
     }
+};
+
+export {
+    patch_history
 };

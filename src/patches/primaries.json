@@ -1,0 +1,3054 @@
+{
+    "liberator": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Short Magazine Count",
+                    [
+                        12,
+                        16
+                    ]
+                ],
+                [
+                    "Starting Short Magazine Count",
+                    [
+                        7,
+                        9
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        80,
+                        90
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        15,
+                        22
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        4,
+                        2
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        70,
+                        80
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                "Horizontal recoil reduced by 30%."
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        60,
+                        70
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        14,
+                        15
+                    ]
+                ],
+                [
+                    "Stagger",
+                    [
+                        10,
+                        15
+                    ]
+                ],
+                [
+                    "Magazine Count",
+                    [
+                        7,
+                        8
+                    ]
+                ],
+                [
+                    "Starting Magazine Count",
+                    [
+                        5,
+                        6
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "Damage against Durable parts",
+                    [
+                        10,
+                        23
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        5,
+                        14
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        55,
+                        60
+                    ]
+                ]
+            ]
+        }
+    },
+    "liberator_car": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Short Magazine Count",
+                    [
+                        12,
+                        16
+                    ]
+                ],
+                [
+                    "Starting Short Magazine Count",
+                    [
+                        7,
+                        9
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        80,
+                        90
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        15,
+                        22
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        4,
+                        3
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        70,
+                        80
+                    ]
+                ]
+            ]
+        },
+        "1.001.201": {
+            "buff": [
+                [
+                    "Reload Time",
+                    [
+                        3,
+                        2.5
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                "Horizontal recoil reduced by 30%.",
+                [
+                    "Ergonomics",
+                    [
+                        65,
+                        70
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        60,
+                        70
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        14,
+                        15
+                    ]
+                ],
+                [
+                    "Stagger",
+                    [
+                        10,
+                        15
+                    ]
+                ],
+                [
+                    "Magazine Count",
+                    [
+                        7,
+                        8
+                    ]
+                ],
+                [
+                    "Starting Magazine Count",
+                    [
+                        5,
+                        6
+                    ]
+                ]
+            ]
+        }
+    },
+    "liberator_conc": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Short Magazine Count",
+                    [
+                        12,
+                        16
+                    ]
+                ],
+                [
+                    "Starting Short Magazine Count",
+                    [
+                        7,
+                        9
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        65,
+                        75
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        30,
+                        35
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        24,
+                        4
+                    ]
+                ]
+            ]
+        },
+        "1.002.201": {
+            "buff": [
+                [
+                    "Magazine Count",
+                    [
+                        5,
+                        6
+                    ]
+                ],
+                [
+                    "Starting Magazine Count",
+                    [
+                        2,
+                        4
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Ergonomics",
+                    [
+                        0,
+                        -10
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Fire rate",
+                    [
+                        320,
+                        400
+                    ]
+                ],
+                [
+                    "Ergonomics",
+                    [
+                        -10,
+                        0
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Magazine Count",
+                    [
+                        6,
+                        5
+                    ]
+                ],
+                [
+                    "Starting Magazine Count",
+                    [
+                        4,
+                        2
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Durable Damage",
+                    [
+                        23,
+                        30
+                    ]
+                ],
+                [
+                    "Magazine Size",
+                    [
+                        30,
+                        60
+                    ]
+                ],
+                [
+                    "Push Force",
+                    [
+                        100,
+                        60
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Magazine Count",
+                    [
+                        10,
+                        6
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "Damage against Durable parts",
+                    [
+                        23,
+                        35
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        55,
+                        65
+                    ]
+                ]
+            ]
+        }
+    },
+    "liberator_pen": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Short Magazine Count",
+                    [
+                        12,
+                        16
+                    ]
+                ],
+                [
+                    "Starting Short Magazine Count",
+                    [
+                        7,
+                        9
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        60,
+                        65
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Starting Magazine Count",
+                    [
+                        5,
+                        6
+                    ]
+                ],
+                [
+                    "Magazine Count",
+                    [
+                        7,
+                        8
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                "Horizontal recoil reduced by 30%",
+                [
+                    "Magazine Size",
+                    [
+                        30,
+                        45
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Magazine Count",
+                    [
+                        10,
+                        7
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        45,
+                        60
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Stagger",
+                    [
+                        15,
+                        10
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                "Added Full Auto mode"
+            ]
+        }
+    },
+    "suppressor": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Short Magazine Count",
+                    [
+                        12,
+                        16
+                    ]
+                ],
+                [
+                    "Starting Short Magazine Count",
+                    [
+                        7,
+                        9
+                    ]
+                ]
+            ]
+        }
+    },
+    "tenderizer": {
+        "1.004.100": {
+            "buff": [
+                [
+                    "Durable Damage",
+                    [
+                        22,
+                        30
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        4,
+                        1
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        95,
+                        105
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                "Added new RPM modes: 600/850"
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Starting Magazine Count",
+                    [
+                        4,
+                        5
+                    ]
+                ],
+                [
+                    "Magazine Size",
+                    [
+                        30,
+                        35
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        60,
+                        95
+                    ]
+                ],
+                [
+                    "Damage against Durable parts",
+                    [
+                        10,
+                        23
+                    ]
+                ],
+                [
+                    "Stagger",
+                    [
+                        10,
+                        15
+                    ]
+                ],
+                [
+                    "Ammo Box Resupply",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Resupply Ammo",
+                    [
+                        4,
+                        7
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Magazine Count",
+                    [
+                        10,
+                        8
+                    ]
+                ],
+                [
+                    "Magazine Size",
+                    [
+                        35,
+                        30
+                    ]
+                ]
+            ]
+        }
+    },
+    "one_two": {
+        "1.007.100": {
+            "buff": [
+                [
+                    "Starting grenades",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Total grenades",
+                    [
+                        3,
+                        5
+                    ]
+                ],
+                [
+                    "Grenades Refill",
+                    [
+                        3,
+                        5
+                    ]
+                ]
+            ]
+        }
+    },
+    "blitzer": {
+        "1.003.200": {
+            "buff": [
+                "Slight increase in stun value applied to enemies"
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Stun Strength",
+                    [
+                        0.7,
+                        1
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Now has a weak stun effect that builds up per shot on its targets."
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                [
+                    "Fire Rate",
+                    [
+                        30,
+                        45
+                    ]
+                ]
+            ]
+        }
+    },
+    "adjucator": {
+        "1.002.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        90,
+                        95
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                "Horizontal recoil reduced by 30%.",
+                [
+                    "Damage",
+                    [
+                        80,
+                        90
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        16,
+                        23
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "Damage against Durable parts",
+                    [
+                        10,
+                        20
+                    ]
+                ],
+                [
+                    "Magazine Size",
+                    [
+                        25,
+                        30
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                "Reduced recoil",
+                [
+                    "Magazine Count",
+                    [
+                        6,
+                        8
+                    ]
+                ],
+                [
+                    "Resupply Magazines",
+                    [
+                        6,
+                        8
+                    ]
+                ]
+            ]
+        }
+    },
+    "crossbow": {
+        "1.002.001": {
+            "buff": [
+                [
+                    "Demo Force",
+                    [
+                        25,
+                        30
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Explosion Inner Radius",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Explosion Outer Radius",
+                    [
+                        4,
+                        6
+                    ]
+                ]
+            ]
+        },
+        "1.001.002": {
+            "buff": [
+                "Is now one-handed."
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "Explosion Armor Penetration",
+                    [
+                        "Light",
+                        "Medium"
+                    ]
+                ],
+                [
+                    "Demo Force",
+                    [
+                        15,
+                        20
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                [
+                    "Muzzle Velocity",
+                    [
+                        50,
+                        100
+                    ]
+                ],
+                [
+                    "Resupply Magazines",
+                    [
+                        6,
+                        8
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Explosion Inner Radius",
+                    [
+                        4,
+                        2
+                    ]
+                ],
+                [
+                    "Explosion Outer Radius",
+                    [
+                        6,
+                        4
+                    ]
+                ],
+                [
+                    "Magazine Count",
+                    [
+                        12,
+                        8
+                    ]
+                ],
+                [
+                    "Ergonomics",
+                    [
+                        65,
+                        45
+                    ]
+                ]
+            ]
+        }
+    },
+    "torcher": {
+        "1.006.100": {
+            "buff": [
+                "Fire now has slowing  and confusion effect"
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                "Burning and fire Damage now scales with enemy size",
+                "Magazine Size increased by 25%",
+                [
+                    "Burn Damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ],
+            "nerf": [
+                "Incendiary Ammunition now less effective at igniting enemies",
+                "Robotic enemies are harder to set on fire than organic ones.",
+                [
+                    "Particle Damage",
+                    [
+                        4,
+                        2
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Damage increased by 50%.",
+                [
+                    "Particle Damage",
+                    [
+                        2,
+                        4
+                    ]
+                ],
+                "Flamer mechanics reverted to before the Escalation of Freedom update.",
+                [
+                    "Armor penetration",
+                    [
+                        "Medium",
+                        "Heavy"
+                    ]
+                ]
+            ]
+        }
+    },
+    "dominator": {
+        "1.003.000": {
+            "buff": [
+                [
+                    "Sway",
+                    [
+                        1,
+                        0.8
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "nerf": [
+                [
+                    "Damage",
+                    [
+                        300,
+                        275
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                "Increased stagger.",
+                [
+                    "Damage",
+                    [
+                        200,
+                        300
+                    ]
+                ]
+            ]
+        }
+    },
+    "sickle": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "Shot delay",
+                    [
+                        0.5,
+                        0.33
+                    ]
+                ],
+                [
+                    "Cooldown start delay",
+                    [
+                        1.33,
+                        0.66
+                    ]
+                ],
+                [
+                    "Fire Limit",
+                    [
+                        6.9,
+                        8.4
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Heat build up",
+                    [
+                        1.15,
+                        0.95
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        55,
+                        60
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        5,
+                        6
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "nerf": [
+                [
+                    "Magazine Count",
+                    [
+                        6,
+                        3
+                    ]
+                ]
+            ]
+        }
+    },
+    "sickle_d": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "Shot delay",
+                    [
+                        0.5,
+                        0.33
+                    ]
+                ],
+                [
+                    "Cooldown start delay",
+                    [
+                        1.33,
+                        0.66
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        55,
+                        60
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        5,
+                        6
+                    ]
+                ]
+            ]
+        },
+        "1.002.103": {
+            "buff": [
+                [
+                    "Starting Magazine Count",
+                    [
+                        1,
+                        2
+                    ]
+                ],
+                [
+                    "Magazine Count",
+                    [
+                        2,
+                        3
+                    ]
+                ]
+            ],
+            "na": [
+                "0-25% heat: Medium penetration 55 Damage - Deals 0 Damage/second to players",
+                "26-90% heat: Medium penetration 55 Damage - Deals 10 Damage/second to players",
+                "+91% heat: Medium penetration 55 Damage - Deals 50 Damage/second to players + fire status effect",
+                "0-25% heat: Light penetration 55 Damage - Deals 0 Damage/second to players",
+                "26-50% heat: Medium penetration 55 Damage - Deals 10 Damage/second to players",
+                "51-90% heat: Medium penetration 70 Damage - Deals 20 Damage/second to players",
+                "+91% heat: Heavy penetration 70 Damage - Deals 50 Damage/second to players + fire status effect",
+                "5 Durable Damage at 0-50% heat",
+                "7 Durable Damage at +51%"
+            ]
+        }
+    },
+    "scythe": {
+        "1.003.000": {
+            "buff": [
+                "Burning Damage now scales with enemy size",
+                [
+                    "Burn Damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Cooldown is now faster.",
+                "Now sets enemies on fire faster.",
+                "Removed recoil."
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        300,
+                        350
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Magazine Count",
+                    [
+                        6,
+                        4
+                    ]
+                ]
+            ]
+        }
+    },
+    "m7s": {
+        "1.006.001": {
+            "buff": [
+                [
+                    "Sway",
+                    [
+                        1.2,
+                        1
+                    ]
+                ]
+            ]
+        },
+        "1.005.002": {
+            "buff": [
+                "Noise radius reduced by 50%"
+            ]
+        },
+        "1.005.000": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        80,
+                        90
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        16,
+                        18
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        70,
+                        80
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        7,
+                        16
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Drag",
+                    [
+                        0.6,
+                        1.2
+                    ]
+                ]
+            ]
+        }
+    },
+    "m90a": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        605,
+                        726
+                    ]
+                ],
+                [
+                    "Damage per pellet",
+                    [
+                        55,
+                        66
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        220,
+                        264
+                    ]
+                ],
+                [
+                    "Durable Damage per pellet",
+                    [
+                        20,
+                        24
+                    ]
+                ]
+            ]
+        },
+        "1.005.000": {
+            "buff": [
+                [
+                    "Durable Damage",
+                    [
+                        15,
+                        20
+                    ]
+                ]
+            ]
+        }
+    },
+    "ma5c": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "Durable Damage",
+                    [
+                        16,
+                        20
+                    ]
+                ],
+                [
+                    "Recoil Vertical Drift",
+                    [
+                        20,
+                        15
+                    ]
+                ],
+                [
+                    "Recoil Vertical Climb",
+                    [
+                        30,
+                        20
+                    ]
+                ],
+                [
+                    "Recoil Horizontal Climb",
+                    [
+                        12,
+                        6
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        80,
+                        90
+                    ]
+                ]
+            ]
+        }
+    },
+    "knight": {
+        "1.006.001": {
+            "buff": [
+                [
+                    "Sway",
+                    [
+                        1.2,
+                        1
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        70,
+                        90
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        7,
+                        18
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Drag",
+                    [
+                        0.6,
+                        1.2
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        25,
+                        5
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Drag",
+                    [
+                        0.3,
+                        0.6
+                    ]
+                ],
+                [
+                    "Sway",
+                    [
+                        1,
+                        1.2
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        65,
+                        70
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        50,
+                        65
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        5,
+                        7
+                    ]
+                ],
+                [
+                    "recoil",
+                    [
+                        20,
+                        15
+                    ]
+                ],
+                [
+                    "Resupply Ammo",
+                    [
+                        4,
+                        7
+                    ]
+                ],
+                [
+                    "Push Force",
+                    [
+                        4,
+                        5
+                    ]
+                ]
+            ]
+        }
+    },
+    "scorcher": {
+        "1.001.104": {
+            "buff": [
+                "Added Auto Fire mode",
+                [
+                    "Fire rate",
+                    [
+                        250,
+                        350
+                    ]
+                ],
+                [
+                    "Magazine Size",
+                    [
+                        15,
+                        20
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Magazine Count",
+                    [
+                        6,
+                        5
+                    ]
+                ],
+                [
+                    "Drag",
+                    [
+                        1.0,
+                        1.5
+                    ]
+                ]
+            ]
+        }
+    },
+    "purifier": {
+        "1.001.104": {
+            "buff": [
+                "Projectiles can now be charged up with a Damage multiplier",
+                "Minimum charge - 0.1s, Maximum Charge - 1s",
+                "Minimum charge - 50% Damage multiplier.",
+                "Maximum charge - 100% Damage multiplier.",
+                "Explosion minimum charge - Inner radius 1m, outer radius 2m, explosion Damage 75",
+                "Explosion maximum charge - Inner radius 2.9m, outer radius 3m, explosion Damage 300",
+                [
+                    "Maximum charge projectile Damage",
+                    [
+                        100,
+                        200
+                    ]
+                ],
+                [
+                    "Maximum charge projectile Durable Damage",
+                    [
+                        50,
+                        100
+                    ]
+                ],
+                [
+                    "Maximum charge explosion Damage",
+                    [
+                        150,
+                        300
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Drag",
+                    [
+                        1,
+                        1.5
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "Projectile Armor penetration",
+                    [
+                        "Light",
+                        "Medium"
+                    ]
+                ],
+                "Decreased explosion Damage falloff."
+            ]
+        }
+    },
+    "accelerator": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "Reload Time",
+                    [
+                        3.3,
+                        2.7
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Stagger",
+                    [
+                        20,
+                        15
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Magazine Count",
+                    [
+                        8,
+                        12
+                    ]
+                ],
+                [
+                    "Ergonomics",
+                    [
+                        40,
+                        60
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Drag",
+                    [
+                        1.5,
+                        0.1
+                    ]
+                ]
+            ]
+        }
+    },
+    "amendment": {
+        "1.006.001": {
+            "buff": [
+                [
+                    "Bayonet Damage",
+                    [
+                        110,
+                        165
+                    ]
+                ],
+                [
+                    "Bayonet Durable Damage",
+                    [
+                        55,
+                        83
+                    ]
+                ]
+            ]
+        },
+        "1.003.200": {
+            "buff": [
+                [
+                    "Bayonet stagger",
+                    [
+                        20,
+                        25
+                    ]
+                ],
+                "Melee weapons no longer ignore breakable armor."
+            ]
+        },
+        "1.003.101": {
+            "buff": [
+                [
+                    "ergonomics",
+                    [
+                        35,
+                        50
+                    ]
+                ]
+            ]
+        }
+    },
+    "constitution": {
+        "1.007.000": {
+            "buff": [
+                "Added stripper clips"
+            ]
+        },
+        "1.006.001": {
+            "buff": [
+                [
+                    "Bayonet Damage",
+                    [
+                        110,
+                        165
+                    ]
+                ],
+                [
+                    "Bayonet Durable Damage",
+                    [
+                        55,
+                        83
+                    ]
+                ]
+            ]
+        },
+        "1.003.200": {
+            "buff": [
+                [
+                    "Bayonet stagger",
+                    [
+                        20,
+                        25
+                    ]
+                ],
+                "Melee weapons no longer ignore breakable armor."
+            ]
+        }
+    },
+    "eruptor": {
+        "1.003.000": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        10,
+                        5
+                    ]
+                ],
+                [
+                    "Ergonomics",
+                    [
+                        -14,
+                        25
+                    ]
+                ],
+                [
+                    "Fire rate",
+                    [
+                        25,
+                        32
+                    ]
+                ],
+                [
+                    "Sway",
+                    [
+                        1,
+                        0.8
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Projectile Armor penetration",
+                    [
+                        "Medium",
+                        "Heavy"
+                    ]
+                ],
+                [
+                    "Projectile lifetime",
+                    [
+                        0.7,
+                        1
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Re-introduced shrapnel.",
+                "Shrapnel projectiles amount are set to 30.",
+                "Shrapnel Damage is set to 110.",
+                [
+                    "Explosion Inner Radius",
+                    [
+                        2,
+                        4
+                    ]
+                ],
+                [
+                    "Explosion Outer Radius",
+                    [
+                        6,
+                        7
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Explosion Damage",
+                    [
+                        340,
+                        225
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "Total Damage",
+                    [
+                        420,
+                        570
+                    ]
+                ],
+                [
+                    "Explosion Damage",
+                    [
+                        190,
+                        340
+                    ]
+                ]
+            ]
+        },
+        "1.000.302": {
+            "nerf": [
+                "Increased explosion Damage by 40 and removed shrapnel from the explosion."
+            ]
+        },
+        "1.000.300": {
+            "nerf": [
+                "Slightly increased explosion Damage falloff.",
+                [
+                    "Magazine Count",
+                    [
+                        12,
+                        6
+                    ]
+                ]
+            ]
+        }
+    },
+    "diligence": {
+        "1.002.200": {
+            "buff": [
+                [
+                    "Magazine Size",
+                    [
+                        20,
+                        25
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        125,
+                        165
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        32,
+                        45
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "Damage against Durable parts",
+                    [
+                        10,
+                        25
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        112,
+                        125
+                    ]
+                ]
+            ]
+        }
+    },
+    "diligence_cs": {
+        "1.003.000": {
+            "buff": [
+                [
+                    "Sway",
+                    [
+                        1,
+                        0.8
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        140,
+                        200
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        14,
+                        50
+                    ]
+                ],
+                [
+                    "Stagger",
+                    [
+                        15,
+                        20
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        128,
+                        140
+                    ]
+                ],
+                [
+                    "Ergonomics",
+                    [
+                        15,
+                        35
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                [
+                    "Armor penetration",
+                    [
+                        "Light",
+                        "Medium"
+                    ]
+                ]
+            ]
+        }
+    },
+    "breaker": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        330,
+                        396
+                    ]
+                ],
+                [
+                    "Damage per pellet",
+                    [
+                        30,
+                        36
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        66,
+                        88
+                    ]
+                ],
+                [
+                    "Durable Damage per pellet",
+                    [
+                        6,
+                        8
+                    ]
+                ]
+            ]
+        },
+        "1.007.000": {
+            "buff": [
+                [
+                    "Short Magazine Count",
+                    [
+                        9,
+                        11
+                    ]
+                ],
+                [
+                    "Starting Short Magazine Count",
+                    [
+                        6,
+                        7
+                    ]
+                ]
+            ]
+        },
+        "1.002.201": {
+            "nerf": [
+                [
+                    "Magazine Count",
+                    [
+                        10,
+                        7
+                    ]
+                ],
+                [
+                    "Starting Magazine Count",
+                    [
+                        6,
+                        5
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Magazine Count",
+                    [
+                        7,
+                        10
+                    ]
+                ],
+                [
+                    "Starting Magazine Count",
+                    [
+                        5,
+                        6
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Stagger",
+                    [
+                        10,
+                        15
+                    ]
+                ],
+                [
+                    "Magazine Size",
+                    [
+                        13,
+                        16
+                    ]
+                ]
+            ]
+        },
+        "1.000.100": {
+            "nerf": [
+                [
+                    "recoil",
+                    [
+                        30,
+                        55
+                    ]
+                ],
+                [
+                    "Magazine Size",
+                    [
+                        16,
+                        13
+                    ]
+                ]
+            ]
+        }
+    },
+    "breaker_inc": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Short Magazine Count",
+                    [
+                        9,
+                        11
+                    ]
+                ],
+                [
+                    "Starting Short Magazine Count",
+                    [
+                        6,
+                        7
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Burn Damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ],
+            "nerf": [
+                "Removed fire element from pellets.",
+                [
+                    "Status Strength",
+                    [
+                        100,
+                        0.6
+                    ]
+                ]
+            ]
+        },
+        "1.001.002": {
+            "nerf": [
+                [
+                    "Magazine Count",
+                    [
+                        6,
+                        4
+                    ]
+                ],
+                [
+                    "Recoil",
+                    [
+                        28,
+                        41
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                "Fire Damage per tick increased by 50%",
+                [
+                    "Damage",
+                    [
+                        180,
+                        240
+                    ]
+                ],
+                [
+                    "Damage per pellet",
+                    [
+                        15,
+                        20
+                    ]
+                ]
+            ]
+        }
+    },
+    "spray_n_pray": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        240,
+                        288
+                    ]
+                ],
+                [
+                    "Damage per pellet",
+                    [
+                        15,
+                        18
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        64,
+                        80
+                    ]
+                ],
+                [
+                    "Durable Damage per pellet",
+                    [
+                        4,
+                        5
+                    ]
+                ]
+            ]
+        },
+        "1.007.000": {
+            "buff": [
+                [
+                    "Short Magazine Count",
+                    [
+                        16,
+                        20
+                    ]
+                ],
+                [
+                    "Starting Short Magazine Count",
+                    [
+                        11,
+                        12
+                    ]
+                ]
+            ]
+        },
+        "1.002.001": {
+            "buff": [
+                [
+                    "Ergonomics",
+                    [
+                        25,
+                        50
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "Buff": [
+                "Added duckbill muzzle",
+                [
+                    "Pellet Damage",
+                    [
+                        12,
+                        15
+                    ]
+                ],
+                [
+                    "Damage",
+                    [
+                        192,
+                        240
+                    ]
+                ]
+            ]
+        },
+        "1.000.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        114,
+                        192
+                    ]
+                ],
+                [
+                    "Fire Rate",
+                    [
+                        300,
+                        330
+                    ]
+                ],
+                [
+                    "Number Of Pellets",
+                    [
+                        12,
+                        16
+                    ]
+                ],
+                [
+                    "Armor penetration",
+                    [
+                        "Very Light",
+                        "Light"
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Magazine Size",
+                    [
+                        32,
+                        26
+                    ]
+                ]
+            ]
+        }
+    },
+    "cookout": {
+        "1.003.000": {
+            "buff": [
+                [
+                    "Burn Damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "status strength",
+                    [
+                        100,
+                        0.6
+                    ]
+                ]
+            ]
+        }
+    },
+    "punisher": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        405,
+                        486
+                    ]
+                ],
+                [
+                    "Damage per pellet",
+                    [
+                        45,
+                        54
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        108,
+                        135
+                    ]
+                ],
+                [
+                    "Durable Damage per pellet",
+                    [
+                        12,
+                        15
+                    ]
+                ]
+            ]
+        },
+        "1.000.100": {
+            "buff": [
+                [
+                    "Max Ammo",
+                    [
+                        40,
+                        60
+                    ]
+                ],
+                [
+                    "Stagger",
+                    [
+                        20,
+                        35
+                    ]
+                ],
+                [
+                    "Damage per pellet",
+                    [
+                        40,
+                        45
+                    ]
+                ],
+                [
+                    "Damage",
+                    [
+                        360,
+                        405
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Recoil",
+                    [
+                        110,
+                        120
+                    ]
+                ]
+            ]
+        }
+    },
+    "punisher_plas": {
+        "1.004.100": {
+            "buff": [
+                [
+                    "Explosion Damage",
+                    [
+                        150,
+                        225
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Projectile Damage",
+                    [
+                        100,
+                        0
+                    ]
+                ]
+            ]
+        },
+        "1.001.201": {
+            "buff": [
+                [
+                    "Magazine Size",
+                    [
+                        8,
+                        10
+                    ]
+                ]
+            ],
+            "nerf": [
+                "Increased recoil",
+                [
+                    "Fire rate",
+                    [
+                        100,
+                        80
+                    ]
+                ]
+            ],
+            "na": [
+                "The fired projectile now starts off slower and maintains speed longer.",
+                "The fired projectile now has a more noticeable arc."
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                "Reduced recoil",
+                [
+                    "Fire rate",
+                    [
+                        80,
+                        100
+                    ]
+                ]
+            ],
+            "na": [
+                "The fired projectile now starts off faster, but loses speed more rapidly.",
+                "The fired projectile now has a less noticeable arc."
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                "Increased projectile speed",
+                "Decreased Damage falloff on the explosion.",
+                [
+                    "Resupply Magazines",
+                    [
+                        6,
+                        8
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Magazine Count",
+                    [
+                        12,
+                        8
+                    ]
+                ]
+            ]
+        }
+    },
+    "slugger": {
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        280,
+                        330
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        75,
+                        90
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        20,
+                        6
+                    ]
+                ],
+                [
+                    "Damage",
+                    [
+                        250,
+                        280
+                    ]
+                ]
+            ]
+        },
+        "1.001.002": {
+            "buff": [
+                [
+                    "Stagger",
+                    [
+                        20,
+                        30
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Drag",
+                    [
+                        0.5,
+                        2.0
+                    ]
+                ],
+                [
+                    "Spread",
+                    [
+                        6,
+                        20
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "nerf": [
+                [
+                    "Stagger",
+                    [
+                        35,
+                        20
+                    ]
+                ],
+                [
+                    "Damage",
+                    [
+                        280,
+                        250
+                    ]
+                ],
+                [
+                    "Demo Force",
+                    [
+                        20,
+                        10
+                    ]
+                ]
+            ]
+        },
+        "1.000.100": {
+            "buff": [
+                [
+                    "Max Ammo",
+                    [
+                        40,
+                        60
+                    ]
+                ]
+            ]
+        }
+    },
+    "gallant": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Sway",
+                    [
+                        1.2,
+                        1
+                    ]
+                ]
+            ]
+        }
+    },
+    "reprimand": {
+        "1.005.000": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        135,
+                        140
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        125,
+                        135
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Drag",
+                    [
+                        0.6,
+                        1.2
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Drag",
+                    [
+                        0.3,
+                        0.6
+                    ]
+                ],
+                [
+                    "Spread",
+                    [
+                        40,
+                        5
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        50,
+                        40
+                    ]
+                ]
+            ]
+        }
+    },
+    "defender": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Short Magazine Count",
+                    [
+                        9,
+                        12
+                    ]
+                ],
+                [
+                    "Starting Short Magazine Count",
+                    [
+                        6,
+                        8
+                    ]
+                ]
+            ]
+        },
+        "1.006.001": {
+            "buff": [
+                [
+                    "Sway",
+                    [
+                        1.2,
+                        1
+                    ]
+                ]
+            ]
+        },
+        "1.005.000": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        100,
+                        110
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        20,
+                        22
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        80,
+                        100
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        8,
+                        20
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Drag",
+                    [
+                        0.6,
+                        1.2
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        20,
+                        5
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Drag",
+                    [
+                        0.3,
+                        0.6
+                    ]
+                ],
+                [
+                    "Sway",
+                    [
+                        1,
+                        1.2
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        75,
+                        80
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        70,
+                        75
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        7,
+                        8
+                    ]
+                ]
+            ]
+        }
+    },
+    "pummeler": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Short Magazine Count",
+                    [
+                        9,
+                        12
+                    ]
+                ],
+                [
+                    "Starting Short Magazine Count",
+                    [
+                        6,
+                        8
+                    ]
+                ]
+            ]
+        },
+        "1.006.001": {
+            "buff": [
+                [
+                    "Sway",
+                    [
+                        1.2,
+                        1
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        70,
+                        85
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        7,
+                        17
+                    ]
+                ],
+                [
+                    "Stun Strength",
+                    [
+                        1.5,
+                        2
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Drag",
+                    [
+                        0.6,
+                        1.2
+                    ]
+                ]
+            ]
+        },
+        "1.003.200": {
+            "buff": [
+                [
+                    "Stun Strength",
+                    [
+                        1.25,
+                        1.5
+                    ]
+                ],
+                [
+                    "Stun Duration",
+                    [
+                        1.5,
+                        3
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        20,
+                        5
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Sway",
+                    [
+                        1,
+                        1.2
+                    ]
+                ],
+                [
+                    "Drag",
+                    [
+                        0.3,
+                        0.6
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        65,
+                        70
+                    ]
+                ],
+                [
+                    "Stun Strength",
+                    [
+                        1,
+                        1.25
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "nerf": [
+                "Stun buildup reduced."
+            ]
+        }
+    },
+    "stoker": {
+        "1.007.000": {
+            "buff": [
+                [
+                    "Short Magazine Count",
+                    [
+                        10,
+                        13
+                    ]
+                ],
+                [
+                    "Starting Short Magazine Count",
+                    [
+                        6,
+                        7
+                    ]
+                ],
+                [
+                    "Reload Time",
+                    [
+                        2.8,
+                        2.3
+                    ]
+                ]
+            ]
+        }
+    },
+    "sta_11": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        90,
+                        100
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        18,
+                        20
+                    ]
+                ],
+                [
+                    "Ergonomics",
+                    [
+                        80,
+                        90
+                    ]
+                ],
+                [
+                    "Recoil Vertical Drift",
+                    [
+                        20,
+                        12
+                    ]
+                ],
+                [
+                    "Recoil Vertical Climb",
+                    [
+                        10,
+                        8
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        70,
+                        90
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        7,
+                        18
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Drag",
+                    [
+                        0.6,
+                        1.2
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        25,
+                        5
+                    ]
+                ],
+                [
+                    "Sway",
+                    [
+                        1.2,
+                        0.7
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Drag",
+                    [
+                        0.3,
+                        0.6
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        65,
+                        70
+                    ]
+                ]
+            ]
+        }
+    },
+    "sta_52": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "Magazine Count",
+                    [
+                        6,
+                        7
+                    ]
+                ],
+                [
+                    "Recoil Vertical Drift",
+                    [
+                        15,
+                        7.5
+                    ]
+                ],
+                [
+                    "Recoil Vertical Climb",
+                    [
+                        25,
+                        12.5
+                    ]
+                ],
+                [
+                    "Recoil Horizontal Drift",
+                    [
+                        10,
+                        5
+                    ]
+                ],
+                [
+                    "Recoil Horizontal Climb",
+                    [
+                        6,
+                        4
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    " Damage",
+                    [
+                        80,
+                        90
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        15,
+                        22
+                    ]
+                ],
+                [
+                    "Recoil",
+                    [
+                        19,
+                        14
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        4,
+                        2
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        70,
+                        80
+                    ]
+                ]
+            ]
+        }
+    },
+    "variable": {
+        "1.005.000": {
+            "buff": [
+                [
+                    "Durable Damage",
+                    [
+                        20,
+                        23
+                    ]
+                ]
+            ]
+        }
+    }
+}

@@ -1,3 +1,52 @@
+const uniqueKeys = [
+    "Magazine Capacity",
+    "Magazine Count",
+    "Starting Magazine Count",
+    "Ressuply Magazines",
+    "Ressuply Ammo",
+    "Short Magazine Count",
+    "Starting Short Magazine Count",
+
+    "Damage",
+    "Damage Per Shot",
+    "Damage Per Pellet",
+    "Durable Damage",
+    "Fire damage",
+    "Projectile Damage",
+    "Explosion Damage",
+
+    "Fire Rate",
+    "RPM",
+
+    "Reload Time",
+    "Recoil",
+    "Ergonomics",
+    "Spread",
+    "Drag",
+    "Stagger",
+    "Demo Force",
+    "Muzzle Velocity",
+
+    "Armor Penetration",
+    "Projectile Armor Penetration",
+    "Explosion Armor Penetration",
+
+    "Explosion Radius",
+
+    "Cooldown",
+    "Uses",
+    "Call In Time",
+    "Recharge Time",
+
+    "Distance",
+    "Rockets per Salvo",
+    "Rounds per Salvo",
+    "Number of Salvos",
+
+    "Health",
+    "Durability",
+];
+
 const weaponsDict = {
     "1.000.100": {
         breaker: [

@@ -1,0 +1,2130 @@
+{
+    "sup_autocannon": {
+        "1.006.100": {
+            "buff": [
+                [
+                    "Full Reload Time",
+                    [
+                        5.5,
+                        4.5
+                    ]
+                ],
+                [
+                    "Partial Reload Time",
+                    [
+                        2.3,
+                        1.8
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        260,
+                        325
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Shrapnel count",
+                    [
+                        25,
+                        30
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                "Added Flak mode"
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Can now damage heavier enemies like Chargers, Bile Titans, Impalers, Hulks."
+            ]
+        }
+    },
+    "sup_apex": {
+        "1.007.202": {
+            "buff": [
+                [
+                    "Demo Force",
+                    [
+                        20,
+                        30
+                    ]
+                ],
+                [
+                    "Projectile Size",
+                    [
+                        60,
+                        20
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_amr": {
+        "1.004.100": {
+            "buff": [
+                [
+                    "Durable damage",
+                    [
+                        180,
+                        225
+                    ]
+                ],
+                [
+                    "Starting Magazine Count",
+                    [
+                        4,
+                        5
+                    ]
+                ],
+                [
+                    "Magazine Count",
+                    [
+                        6,
+                        8
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Can now damage heavier enemies like Chargers, Bile Titans, Impalers, Hulks.",
+                [
+                    "Durable damage",
+                    [
+                        135,
+                        180
+                    ]
+                ],
+                [
+                    "Stagger force",
+                    [
+                        20,
+                        25
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        350,
+                        450
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        105,
+                        135
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_arc_thrower": {
+        "1.001.100": {
+            "buff": [
+                "Now has a moderate stun effect that builds up on its targets.",
+                "Now jumps additional times.",
+                [
+                    "Durable damage",
+                    [
+                        50,
+                        100
+                    ]
+                ],
+                [
+                    "Range",
+                    [
+                        35,
+                        55
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "nerf": [
+                [
+                    "Range",
+                    [
+                        50,
+                        35
+                    ]
+                ]
+            ],
+            "buff": [
+                "Increased stagger force."
+            ]
+        }
+    },
+    "guard_dog": {
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        60,
+                        65
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Magazine Size",
+                    [
+                        30,
+                        45
+                    ]
+                ],
+                [
+                    "Armor penetration",
+                    [
+                        "Light",
+                        "Medium"
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Damage",
+                    [
+                        70,
+                        60
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        60,
+                        70
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        14,
+                        15
+                    ]
+                ],
+                [
+                    "Stagger Force",
+                    [
+                        10,
+                        15
+                    ]
+                ]
+            ]
+        },
+        "1.001.002": {
+            "buff": [
+                "Can now be refilled from ammo boxes",
+                [
+                    "Magazine Count",
+                    [
+                        6,
+                        8
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "Damage against Durable parts",
+                    [
+                        10,
+                        23
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        5,
+                        14
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        55,
+                        60
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                [
+                    "Ammo Box Resupply",
+                    [
+                        2,
+                        8
+                    ]
+                ]
+            ]
+        }
+    },
+    "guard_hot": {
+        "1.006.100": {
+            "buff": [
+                "Fire now causes slowing and confusion effects"
+            ]
+        }
+    },
+    "guard_rover": {
+        "1.003.000": {
+            "buff": [
+                "Burning and fire Damage now scales with enemy size",
+                [
+                    "Burn damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                "Decreased damage by 30%."
+            ]
+        }
+    },
+    "guard_breath": {
+        "1.006.202": {
+            "buff": [
+                "Gas now slows enemies by 25%"
+            ]
+        },
+        "1.002.101": {
+            "buff": [
+                "It will now prioritize enemies unaffected by gas status effect",
+                [
+                    "Gas Effect Duration",
+                    [
+                        6,
+                        10
+                    ]
+                ],
+                [
+                    "Range",
+                    [
+                        10,
+                        20
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_c4_pack": {
+        "1.006.001": {
+            "buff": [
+                [
+                    "Demo force",
+                    [
+                        30,
+                        40
+                    ]
+                ]
+            ]
+        }
+    },
+    "flag": {
+        "1.006.202": {
+            "buff": [
+                [
+                    "Stamina Cost",
+                    [
+                        5,
+                        3
+                    ]
+                ]
+            ]
+        },
+        "1.006.100": {
+            "buff": [
+                "Enemies will prioritize targeting anyone waving the One True Flag."
+            ]
+        },
+        "1.006.001": {
+            "buff": [
+                [
+                    "damage",
+                    [
+                        110,
+                        200
+                    ]
+                ],
+                [
+                    "durable damage",
+                    [
+                        55,
+                        100
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_breaching_hammer": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "Max Ammo",
+                    [
+                        7,
+                        10
+                    ]
+                ]
+            ]
+        },
+        "1.006.100": {
+            "buff": [
+                [
+                    "Explosion Damage",
+                    [
+                        2100,
+                        2200
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_defoliation_tool": {
+        "1.006.202": {
+            "buff": [
+                "Increased hitbox",
+                "Longer hitbox duration",
+                "Armor penetration scales twice as fast",
+                [
+                    "stamina cost",
+                    [
+                        10,
+                        5
+                    ]
+                ]
+            ]
+        },
+        "1.006.001": {
+            "buff": [
+                [
+                    "damage",
+                    [
+                        300,
+                        450
+                    ]
+                ],
+                [
+                    "durable damage",
+                    [
+                        150,
+                        225
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_eat": {
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile Damage",
+                    [
+                        650,
+                        2000
+                    ]
+                ],
+                [
+                    "Drag factor",
+                    [
+                        30,
+                        0
+                    ]
+                ],
+                [
+                    "Projectile durable damage",
+                    [
+                        650,
+                        2000
+                    ]
+                ]
+            ]
+        }
+    },
+    "exo_patriot": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        600,
+                        420
+                    ]
+                ],
+                [
+                    "Main Health",
+                    [
+                        1600,
+                        1800
+                    ]
+                ],
+                [
+                    "Main Armor",
+                    [
+                        "Medium",
+                        "Heavy"
+                    ]
+                ],
+                [
+                    "Arm health",
+                    [
+                        600,
+                        800
+                    ]
+                ],
+                [
+                    "Leg health",
+                    [
+                        500,
+                        550
+                    ]
+                ],
+                [
+                    "Arm/Leg Armor",
+                    [
+                        "Light",
+                        "Medium"
+                    ]
+                ]
+            ]
+        },
+        "1.006.202": {
+            "buff": [
+                "The Exo suit will only die if the main healthpool is depleted",
+                [
+                    "Main Health",
+                    [
+                        850,
+                        1600
+                    ]
+                ],
+                [
+                    "Arm health",
+                    [
+                        350,
+                        600
+                    ]
+                ],
+                "Exo suit arms now have a 50% explosion resistance"
+            ],
+            "nerf": [
+                "Increased vulnerability to acid attacks by 50%"
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                "Missile large angle armor penetration increased from Heavy to Anti-Tank I",
+                [
+                    "Gatling Gun Max Ammo",
+                    [
+                        1000,
+                        1350
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Uses",
+                    [
+                        2,
+                        3
+                    ]
+                ]
+            ]
+        },
+        "1.002.001": {
+            "buff": [
+                [
+                    "Main Health",
+                    [
+                        600,
+                        850
+                    ]
+                ],
+                "Cockpit armor increased from Light to Medium",
+                [
+                    "Arm health pool",
+                    [
+                        250,
+                        350
+                    ]
+                ],
+                [
+                    "Arm health",
+                    [
+                        250,
+                        350
+                    ]
+                ],
+                "Arm armor decreased from Medium to Light",
+                [
+                    "Leg health pool",
+                    [
+                        500,
+                        600
+                    ]
+                ],
+                [
+                    "Leg health",
+                    [
+                        250,
+                        350
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Main durability",
+                    [
+                        100,
+                        20
+                    ]
+                ],
+                [
+                    "Arm explosion damage resistance",
+                    [
+                        100,
+                        0
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Gatling Gun Stagger Force",
+                    [
+                        15,
+                        20
+                    ]
+                ],
+                [
+                    "Rocket Damage",
+                    [
+                        400,
+                        1250
+                    ]
+                ],
+                [
+                    "Rocket durable damage",
+                    [
+                        400,
+                        1250
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "Gatling Gun Damage",
+                    [
+                        80,
+                        90
+                    ]
+                ],
+                [
+                    "Damage against durable body parts",
+                    [
+                        7.5,
+                        25
+                    ]
+                ]
+            ]
+        }
+    },
+    "exo_emancipator": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        600,
+                        420
+                    ]
+                ],
+                [
+                    "Main Health",
+                    [
+                        1600,
+                        1800
+                    ]
+                ],
+                [
+                    "Main Armor",
+                    [
+                        "Medium",
+                        "Heavy"
+                    ]
+                ],
+                [
+                    "Arm health",
+                    [
+                        600,
+                        800
+                    ]
+                ],
+                [
+                    "Leg health",
+                    [
+                        500,
+                        550
+                    ]
+                ],
+                [
+                    "Arm/Leg Armor",
+                    [
+                        "Light",
+                        "Medium"
+                    ]
+                ]
+            ]
+        },
+        "1.006.202": {
+            "buff": [
+                "The Exo suit will only die if the main healthpool is depleted",
+                [
+                    "Main Health",
+                    [
+                        850,
+                        1600
+                    ]
+                ],
+                [
+                    "Arm health",
+                    [
+                        350,
+                        600
+                    ]
+                ],
+                "Exo suit arms now have a 50% explosion resistance"
+            ],
+            "nerf": [
+                "Increased vulnerability to acid attacks by 50%"
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Uses",
+                    [
+                        2,
+                        3
+                    ]
+                ]
+            ]
+        },
+        "1.002.001": {
+            "buff": [
+                [
+                    "Main Health",
+                    [
+                        600,
+                        850
+                    ]
+                ],
+                "Cockpit armor increased from Light to Medium",
+                [
+                    "Arm health pool",
+                    [
+                        250,
+                        350
+                    ]
+                ],
+                [
+                    "Arm health",
+                    [
+                        250,
+                        350
+                    ]
+                ],
+                "Arm armor decreased from Medium to Light",
+                [
+                    "Leg health pool",
+                    [
+                        500,
+                        600
+                    ]
+                ],
+                [
+                    "Leg health",
+                    [
+                        250,
+                        350
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Main durability",
+                    [
+                        100,
+                        20
+                    ]
+                ],
+                [
+                    "Arm explosion damage resistance",
+                    [
+                        100,
+                        0
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Durable damage",
+                    [
+                        60,
+                        150
+                    ]
+                ],
+                [
+                    "Max Ammo",
+                    [
+                        150,
+                        200
+                    ]
+                ],
+                [
+                    "Rate of fire",
+                    [
+                        125,
+                        175
+                    ]
+                ]
+            ]
+        }
+    },
+    "exo_lumberer": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "flame particle damage",
+                    [
+                        3,
+                        8
+                    ]
+                ]
+            ]
+        },
+        "1.006.300": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        600,
+                        420
+                    ]
+                ],
+                [
+                    "Main Health",
+                    [
+                        1600,
+                        1800
+                    ]
+                ],
+                [
+                    "Main Armor",
+                    [
+                        "Medium",
+                        "Heavy"
+                    ]
+                ],
+                [
+                    "Arm health",
+                    [
+                        600,
+                        800
+                    ]
+                ],
+                [
+                    "Leg health",
+                    [
+                        500,
+                        550
+                    ]
+                ],
+                [
+                    "Arm/Leg Armor",
+                    [
+                        "Light",
+                        "Medium"
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_spear": {
+        "1.006.202": {
+            "buff": [
+                [
+                    "Max Ammo",
+                    [
+                        3,
+                        4
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        1000,
+                        4000
+                    ]
+                ],
+                [
+                    "Durable Damage",
+                    [
+                        1000,
+                        4000
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                [
+                    "Resupply Ammo",
+                    [
+                        1,
+                        2
+                    ]
+                ]
+            ]
+        },
+        "1.000.100": {
+            "buff": [
+                "Can be replenished from ammo boxes"
+            ]
+        }
+    },
+    "sup_flamethrower": {
+        "1.006.100": {
+            "buff": [
+                "Fire now causes slowing and confusion effects"
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Magazine Size",
+                    [
+                        130,
+                        150
+                    ]
+                ],
+                [
+                    "Starting Magazine Count",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Magazine Count",
+                    [
+                        4,
+                        5
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                [
+                    "Magazine Size",
+                    [
+                        100,
+                        130
+                    ]
+                ],
+                "Burning and fire Damage now scales with enemy size",
+                [
+                    "Burn Damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ],
+            "nerf": [
+                "Incendiary Ammunition now less effective at igniting enemies",
+                "Robotic enemies are harder to set on fire than organic ones.",
+                [
+                    "Particle Damage",
+                    [
+                        4,
+                        2
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Can now damage heavier enemies like Chargers, Bile Titans, Impalers, Hulks.",
+                "Flamer mechanics reverted to before the Escalation of Freedom update.",
+                [
+                    "Particle damage",
+                    [
+                        3,
+                        4
+                    ]
+                ],
+                [
+                    "Armor penetration",
+                    [
+                        "Medium",
+                        "Heavy"
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "nerf": [
+                "Burning damage reduced by 15%."
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                "Fire damage per tick increased by 50%"
+            ]
+        },
+        "1.000.100": {
+            "buff": [
+                "Increased damage per second by 50%."
+            ]
+        }
+    },
+    "sup_grenade_launcher": {
+        "1.006.100": {
+            "nerf": [
+                [
+                    "Explosion Armor Penetration",
+                    [
+                        "Heavy",
+                        "Medium"
+                    ]
+                ]
+            ]
+        },
+        "1.006.001": {
+            "buff": [
+                [
+                    "Explosion Armor Penetration",
+                    [
+                        "Medium",
+                        "Heavy"
+                    ]
+                ]
+            ]
+        },
+        "1.002.201": {
+            "buff": [
+                [
+                    "Drag",
+                    [
+                        6,
+                        1.2
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "nerf": [
+                [
+                    "Drag",
+                    [
+                        1.2,
+                        6
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Starting Magazine Count",
+                    [
+                        1,
+                        2
+                    ]
+                ],
+                [
+                    "Magazine Count",
+                    [
+                        2,
+                        3
+                    ]
+                ],
+                [
+                    "Explosion Inner Radius",
+                    [
+                        2.5,
+                        3.5
+                    ]
+                ],
+                [
+                    "Explosion Outer Radius",
+                    [
+                        6.5,
+                        7.5
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "explosion damage",
+                    [
+                        350,
+                        400
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Explosion Push Force",
+                    [
+                        40,
+                        30
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_belt_fed_gl": {
+        "1.006.100": {
+            "buff": [
+                [
+                    "Max Ammo",
+                    [
+                        100,
+                        120
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_deescalator": {
+        "1.006.100": {
+            "buff": [
+                "Added stage reload.",
+                [
+                    "Full Reload Time",
+                    [
+                        7.5,
+                        5.5
+                    ]
+                ],
+                [
+                    "Partial Reload Time",
+                    [
+                        3.5,
+                        2.5
+                    ]
+                ],
+                [
+                    "Rate of Fire",
+                    [
+                        160,
+                        200
+                    ]
+                ]
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        55,
+                        100
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        55,
+                        70
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_recoilless_rifle": {
+        "1.001.104": {
+            "buff": [
+                "Added High Explosive mode"
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        650,
+                        3200
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        650,
+                        3200
+                    ]
+                ]
+            ]
+        },
+        "1.000.402": {
+            "buff": [
+                [
+                    "Reload time",
+                    [
+                        8,
+                        6
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "nerf": [
+                [
+                    "Reload time",
+                    [
+                        6,
+                        8
+                    ]
+                ]
+            ]
+        },
+        "1.000.200": {
+            "buff": [
+                [
+                    "Resupply Ammo",
+                    [
+                        2,
+                        3
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_laser_cannon": {
+        "1.006.100": {
+            "buff": [
+                [
+                    "Beam Range",
+                    [
+                        200,
+                        1000
+                    ]
+                ]
+            ]
+        },
+        "1.003.000": {
+            "buff": [
+                "Burning damage now scales with enemy size",
+                [
+                    "Burn damage",
+                    [
+                        50,
+                        100
+                    ]
+                ]
+            ]
+        },
+        "1.002.001": {
+            "buff": [
+                "Decreased heat buildup by 20%",
+                [
+                    "Magazine Count",
+                    [
+                        1,
+                        2
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Removed recoil.",
+                "Now sets enemies on fire faster.",
+                "Can now damage heavier enemies like Chargers, Bile Titans, Impalers, and Hulks."
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        300,
+                        350
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Durable damage",
+                    [
+                        300,
+                        200
+                    ]
+                ]
+            ]
+        },
+        "1.000.100": {
+            "buff": [
+                [
+                    "Durable damage",
+                    [
+                        135,
+                        300
+                    ]
+                ],
+                [
+                    "Ergonomics",
+                    [
+                        10,
+                        45
+                    ]
+                ],
+                [
+                    "Armor penetration",
+                    [
+                        "Medium",
+                        "Heavy"
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_quasar_cannon": {
+        "1.001.100": {
+            "buff": [
+                [
+                    "Projectile damage",
+                    [
+                        650,
+                        2000
+                    ]
+                ],
+                [
+                    "Projectile durable damage",
+                    [
+                        650,
+                        2000
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "na": [
+                "Reload speed on Cold planets -2.5 seconds.",
+                "Reload speed on Hot planets +2.5 seconds."
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                [
+                    "Recharge time",
+                    [
+                        10,
+                        15
+                    ]
+                ]
+            ]
+        }
+    },
+    "backpack_jump": {
+        "1.002.001": {
+            "buff": [
+                "Can now aim whilst airborne",
+                "Can now stim whilst airborne"
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                "Stronger thrust force",
+                "Will have a slightly higher jump and more forward momentum",
+                [
+                    "Cooldown",
+                    [
+                        20,
+                        15
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_maxigun": {
+        "1.007.200": {
+            "buff": [
+                [
+                    "Stagger force",
+                    [
+                        15,
+                        20
+                    ]
+                ],
+                [
+                    "Movement delay after firing",
+                    [
+                        0.5,
+                        0
+                    ]
+                ],
+                [
+                    "Stagger impulse",
+                    [
+                        12,
+                        24
+                    ]
+                ]
+            ]
+        },
+        "1.006.100": {
+            "buff": [
+                [
+                    "Ammo capacity",
+                    [
+                        750,
+                        1000
+                    ]
+                ]
+            ]
+        }
+    },
+    "frv": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Main health",
+                    [
+                        2000,
+                        2400
+                    ]
+                ],
+                [
+                    "tire health",
+                    [
+                        300,
+                        350
+                    ]
+                ]
+            ]
+        },
+        "1.006.001": {
+            "buff": [
+                "Helldivers can now reload while inside the FRV"
+            ]
+        },
+        "1.004.100": {
+            "buff": [
+                [
+                    "Tire explosion damage reduction",
+                    [
+                        0,
+                        65
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_stalwart": {
+        "1.004.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        80,
+                        90
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        15,
+                        22
+                    ]
+                ]
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        70,
+                        80
+                    ]
+                ]
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Ergonomics",
+                    [
+                        25,
+                        40
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        60,
+                        70
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        14,
+                        17
+                    ]
+                ],
+                [
+                    "Stagger force",
+                    [
+                        10,
+                        15
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "Damage against Durable parts",
+                    [
+                        10,
+                        23
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        5,
+                        14
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        55,
+                        60
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_hmg": {
+        "1.001.104": {
+            "buff": [
+                [
+                    "Magazine capacity",
+                    [
+                        75,
+                        100
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                "Can now damage heavier enemies like Chargers, Bile Titans, Impalers, Hulks.",
+                [
+                    "Stagger force",
+                    [
+                        20,
+                        25
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Durable damage",
+                    [
+                        50,
+                        35
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "fire rate",
+                    [
+                        "450/750/900",
+                        "450/600/750"
+                    ]
+                ],
+                [
+                    "stagger strength",
+                    [
+                        15,
+                        20
+                    ]
+                ],
+                [
+                    "projectile damage",
+                    [
+                        100,
+                        150
+                    ]
+                ],
+                [
+                    "Damage against Durable parts",
+                    [
+                        23,
+                        33
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        35,
+                        50
+                    ]
+                ],
+                [
+                    "reload time",
+                    [
+                        7,
+                        5.5
+                    ]
+                ]
+            ]
+        },
+        "1.000.300": {
+            "buff": [
+                "Third person crosshair enabled"
+            ]
+        },
+        "1.000.200": {
+            "na": [
+                "The highest fire rate mode reduced from 1200 rpm to 950 rpm."
+            ]
+        }
+    },
+    "sup_mg": {
+        "1.001.104": {
+            "buff": [
+                [
+                    "Max Ammo",
+                    [
+                        150,
+                        175
+                    ]
+                ],
+                [
+                    "Starting Magazine Count",
+                    [
+                        1,
+                        2
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Stagger force",
+                    [
+                        15,
+                        20
+                    ]
+                ]
+            ]
+        },
+        "1.000.400": {
+            "buff": [
+                [
+                    "reload time",
+                    [
+                        5,
+                        4.5
+                    ]
+                ],
+                [
+                    "Magazine Count",
+                    [
+                        3,
+                        4
+                    ]
+                ],
+                [
+                    "Damage",
+                    [
+                        80,
+                        90
+                    ]
+                ],
+                [
+                    "Damage against Durable parts",
+                    [
+                        7.5,
+                        25
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        7,
+                        23
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_commando": {
+        "1.001.100": {
+            "buff": [
+                [
+                    "Damage",
+                    [
+                        450,
+                        1100
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        450,
+                        1100
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Demo Force",
+                    [
+                        40,
+                        30
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_solo_silo": {
+        "1.004.100": {
+            "buff": [
+                "Enemies will no longer target the Solo Silo",
+                [
+                    "Health",
+                    [
+                        800,
+                        1500
+                    ]
+                ]
+            ]
+        },
+        "1.004.001": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        210,
+                        180
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_epoch": {
+        "1.004.100": {
+            "buff": [
+                [
+                    "Charge Duration",
+                    [
+                        3,
+                        3.25
+                    ]
+                ],
+                [
+                    "Uncharged Damage",
+                    [
+                        400,
+                        500
+                    ]
+                ],
+                [
+                    "Demo Force",
+                    [
+                        10,
+                        30
+                    ]
+                ]
+            ]
+        },
+        "1.003.202": {
+            "buff": [
+                [
+                    "Spread",
+                    [
+                        "150/100",
+                        "30/30"
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_airburst_launcher": {
+        "1.002.001": {
+            "buff": [
+                "Added Cluster mode"
+            ]
+        },
+        "1.001.104": {
+            "buff": [
+                [
+                    "Reload duration",
+                    [
+                        7,
+                        5
+                    ]
+                ],
+                [
+                    "Bomb explosion damage",
+                    [
+                        250,
+                        500
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_railgun": {
+        "1.003.000": {
+            "buff": [
+                [
+                    "spread",
+                    [
+                        10,
+                        0.1
+                    ]
+                ]
+            ]
+        },
+        "1.001.100": {
+            "buff": [
+                [
+                    "Full Charge damage",
+                    [
+                        150,
+                        250
+                    ]
+                ],
+                [
+                    "Durable damage",
+                    [
+                        60,
+                        225
+                    ]
+                ]
+            ],
+            "nerf": [
+                "No longer increases armor penetration level when overcharging."
+            ]
+        },
+        "1.000.300": {
+            "nerf": [
+                "Armor penetration in safe mode increased from Heavy to Anti-Tank I .",
+                "Armor penetration in unsafe mode increased from Heavy to Anti-Tank I .",
+                [
+                    "Stagger force",
+                    [
+                        50,
+                        35
+                    ]
+                ]
+            ]
+        },
+        "1.000.100": {
+            "nerf": [
+                "Decreased armor penetration in Safe Mode.",
+                "Armor penetration decreased from 12 to Heavy .",
+                [
+                    "Durable damage",
+                    [
+                        120,
+                        60
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_speargun": {
+        "1.004.001": {
+            "buff": [
+                [
+                    "Reload",
+                    [
+                        3.5,
+                        2.5
+                    ]
+                ]
+            ]
+        }
+    },
+    "backpack_ballistic": {
+        "1.006.300": {
+            "buff": [
+                [
+                    "Armor",
+                    [
+                        "Medium",
+                        "Heavy"
+                    ]
+                ]
+            ]
+        },
+        "1.006.202": {
+            "buff": [
+                [
+                    "health",
+                    [
+                        600,
+                        1000
+                    ]
+                ]
+            ]
+        },
+        "1.006.001": {
+            "buff": [
+                [
+                    "Cooldown",
+                    [
+                        300,
+                        240
+                    ]
+                ]
+            ]
+        },
+        "1.002.101": {
+            "buff": [
+                "Now blocks melee attacks",
+                "Now absorbs damage from Terminid bile",
+                [
+                    "Health",
+                    [
+                        400,
+                        600
+                    ]
+                ],
+                [
+                    "Durability",
+                    [
+                        0,
+                        70
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Armor",
+                    [
+                        "Heavy",
+                        "Medium"
+                    ]
+                ]
+            ]
+        }
+    },
+    "backpack_shield": {
+        "1.000.100": {
+            "buff": [
+                [
+                    "Regen rate",
+                    [
+                        30,
+                        150
+                    ]
+                ]
+            ],
+            "nerf": [
+                [
+                    "Regen delay",
+                    [
+                        5,
+                        12
+                    ]
+                ],
+                [
+                    "Recharge delay",
+                    [
+                        7,
+                        60
+                    ]
+                ]
+            ]
+        }
+    },
+    "sup_wasp": {
+        "1.006.100": {
+            "buff": [
+                [
+                    "Armor penetration",
+                    [
+                        "Heavy",
+                        "Anti-Tank II"
+                    ]
+                ],
+                [
+                    "Projectile damage",
+                    [
+                        0,
+                        200
+                    ]
+                ],
+                [
+                    "Projectile Durable damage",
+                    [
+                        0,
+                        200
+                    ]
+                ],
+                [
+                    "Stagger Force",
+                    [
+                        30,
+                        35
+                    ]
+                ]
+            ]
+        },
+        "1.006.001": {
+            "nerf": [
+                "Projectile armor penetration decreased from Anti-Tank II to Heavy",
+                [
+                    "Projectile damage",
+                    [
+                        200,
+                        0
+                    ]
+                ],
+                [
+                    "Projectile durable damage",
+                    [
+                        200,
+                        0
+                    ]
+                ],
+                [
+                    "Stagger Force",
+                    [
+                        35,
+                        30
+                    ]
+                ]
+            ]
+        }
+    },
+    "bastion": {
+        "1.006.300": {
+            "buff": [
+                "All parts have armor increased from Medium to Heavy"
+            ]
+        }
+    },
+    "sup_sterilizer": {
+        "1.006.300": {
+            "buff": [
+                "Less affected by wind by 60%",
+                [
+                    "Max Ammo",
+                    [
+                        100,
+                        125
+                    ]
+                ],
+                [
+                    "Starting Magazine Count",
+                    [
+                        2,
+                        3
+                    ]
+                ]
+            ]
+        },
+        "1.006.202": {
+            "buff": [
+                "Gas now slows enemies by 25%"
+            ]
+        },
+        "1.002.200": {
+            "buff": [
+                [
+                    "Ergonomics",
+                    [
+                        5,
+                        20
+                    ]
+                ]
+            ]
+        },
+        "1.002.101": {
+            "buff": [
+                "Removed the crosshair drift recoil",
+                "Decreased the camera climb recoil",
+                [
+                    "Gas Effect Duration",
+                    [
+                        6,
+                        10
+                    ]
+                ]
+            ]
+        }
+    }
+}
